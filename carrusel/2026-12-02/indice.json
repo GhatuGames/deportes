@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-02",
+  "fechaTexto": "miércoles 2 de diciembre de 2026",
+  "generado": "2026-12-02T13:46:26Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 2 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores",
+      "resumen": "La fecha 28 del torneo todos contra todos se pondrá en marcha este martes con dos partidos: ABB visitará a Real Oruro en un duelo clave por la permanencia, mientras que Real Potosí recibirá.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/abb-juega-mucho-oruro-real-potosi-quiere-acercarse-libertadores_1796130325",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "FC Universitario amarga a Real Potosí en la Villa Imperial",
+      "resumen": "FC Universitario ganó 1-0 en la Villa Imperial, alcanzó los 31 puntos y dejó atrás la preocupación por el descenso.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/fc-universitario-amarga-real-potosi-villa-imperial_1796179914",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "FC Universitario amarga a Real Potosí en la Villa Imperial (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Guabirá y Tomayapo se perjudicaron con un empate (0-0)",
+      "resumen": "El Azucarero empató sin goles ante Real Tomayapo este martes en el estadio IV Centenario. El resultado mantiene a Guabirá en zona de clasificación internacional, aunque bajo presión.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/guabira-tomayapo-perjudicaron-empate-0-0_1796168189",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Guabirá y Tomayapo se perjudicaron con un empate (0-0) (según El Deber)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional",
+      "resumen": "Edmand Lara no escondió su sentimiento por Wilstermann. El vicepresidente del Estado apareció con la camiseta del ‘Rojo’ y escudo al pecho, para felicitar al ‘Hércules’ por la conquista.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/lara-festeja-titulo-wilster-lanza-mensaje-regreso-liga-profesional/20261201155624999948.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional (según Opinión)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto",
+      "resumen": "El seleccionado nacional quedó entre las cuatro mejores del torneo, en una campaña que combinó buenos resultados deportivos con dificultades económicas y una polémica que marcó su despedida.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/la-verde-de-talla-baja-vuelve-tras-un-mundial-inolvidable-cuando-llega-a-bolivia-2026121143755",
+      "etiqueta": "La Verde · Talla baja",
+      "alt": "La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto (según Red Uno)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”",
+      "resumen": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”.",
+      "medio": "TN",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYkQ5QUtmaUdMdnpCcmV5SVdoby1jdkYtOGxsb0lmR095UHVZSjBmR3dBNnJoUlM1ZTdRTjZ4VEloZDBGaDhjQVRkTU1uSnFfc25sSkZfazJjalA4bnV0YWEyUnpKaVdxT3NoMURPaGVXdGE0X2VBVjhQaGhiQTJiNnRaUFhZM0dyMWYwTHhha25BMEQ1WC1COGV0YVVSUHBVOFZpekhiS2RyN3EzYVpuUWg0OC1SOEExdXVEcUItamZyRExoSXo5ekx3MmpMMkRldWxsdjkzOFRHQWtnaGxTMXNtcU82czI3NGhlTng0WV9KZ21CTGwwZDR3bzfSAZACQVVfeXFMT3hpWi14NDZMWXNUYWl6SmQwQ3JVQnh0Vk9DWjZscmk2TkJrUUgxZUFaZm82UnhEYVE3Rnh1SVdsZk9GeEZES0ZReGxHeUdKUVhWUmFsQXBQam96aTJPdlRJamdySWYxclF2T29GQ1lYVk9xVHVTZm5Dc09ZMjQ2OENWXzM4OE1MVUlMS0FnRDVXdkhoM0xVb0VubWJIS09SbFdxTEc0UnVWejRWampzSjB2Nk0zSXdGWmtnVzFNQWkydThtaGpSbEpXQzE1RmlwVnRjREd1aVpyclFNSVFTZnJMdEhfQXBScHRiTjBWbXhwQXN5dkptUGdWRnhtRUJRWXpjR0hjU1YyQ252QUp0TWM?oc=5",
+      "etiqueta": "Copas",
+      "alt": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera” (según TN)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 2 de diciembre de 2026\n\n1️⃣ ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores\n2️⃣ FC Universitario amarga a Real Potosí en la Villa Imperial\n3️⃣ Guabirá y Tomayapo se perjudicaron con un empate (0-0)\n4️⃣ Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional\n5️⃣ La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto\n6️⃣ Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #CopaLibertadores #BocaJuniors",
+  "zip": "ghatu-deportes-carrusel-2026-12-02.zip"
+}
