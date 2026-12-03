@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-03",
+  "fechaTexto": "jueves 3 de diciembre de 2026",
+  "generado": "2026-12-03T13:50:53Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, jueves 3 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "El Tigre tenía la victoria en las manos y cedió un empate en casa",
+      "resumen": "The Strongest y Nacional Potosí empataron esta noche (2-2) en juego disputado por la fecha 28 del certamen de la División Profesional del Fútbol boliviano. El plantel dirigido por Antonio.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/03/el-tigre-tenia-la-victoria-en-las-manos-y-cedio-un-empate-en-casa/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "El Tigre tenía la victoria en las manos y cedió un empate en casa (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante",
+      "resumen": "Bolívar mantiene el ritmo en la recta final del torneo de la División Profesional del fútbol boliviano. Esta noche consiguió un valioso triunfo frente a Oriente Petrolero (3-1) en calidad.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/03/bolivar-hace-valer-su-jerarquia-y-somete-a-oriente-3-1-de-visitante/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante (según El Diario)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima",
+      "resumen": "Los equipos paceños tuvieron una jornada de resultados importantes en la fecha 28 del torneo todos contra todos de la División Profesional. Always Ready goleó 6-0 a Blooming, The Strongest.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/always-ready-golea-the-strongest-asegura-libertadores-bolivar-gana-mantiene-cima/202612022339441000011.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima (según Opinión)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana",
+      "resumen": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana.",
+      "medio": "Montero Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0tsampxRHQzd3JaQjJwQVRaYXVocVlsbEZiVWl1aFFqR1lWRG5OQnVrTW0ydTJBSEc4Tm90M1UydDN3RWxYQTA5alNkOHBfOHVzanpuMU1zQ19FMlg2Z3ZYaFBFNVBTTU1zRnFBWFRnZUNvWWYxejJlMGJMY01rcXZ1SDcxdEhSd1RobV9SR093Q1o2VUNKekZheENvUnF0bTV5Qnh3VUE0dV9Vai1vTUIwMi1lVWxtMmFMb0RRS21OaGpQYWp2Ym1PNi0?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana (según Montero Noticias)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Bolivia recibió con orgullo a su selección de fútbol de talla baja",
+      "resumen": "El combinado nacional arribó este miércoles al aeropuerto de Viru Viru luego de ubicarse entre las cuatro mejores selecciones del planeta en Marruecos.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/bolivia-recibio-con-orgullo-a-su-seleccion-de-futbol-de-talla-baja-2026122202135",
+      "etiqueta": "La Verde · Talla baja",
+      "alt": "Bolivia recibió con orgullo a su selección de fútbol de talla baja (según Red Uno)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico",
+      "resumen": "El exjugador, que militó en las filas del Mallorca, falleció este miércoles a los 58 años.",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/deportes/futbol/muere-palhinha-tres-veces-campeon-libertadores-idolo-sao-paulo-tras-sufrir-un-accidente-trafico_7068922_0.html",
+      "etiqueta": "Copas",
+      "alt": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico (según 20minutos)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\njueves 3 de diciembre de 2026\n\n1️⃣ El Tigre tenía la victoria en las manos y cedió un empate en casa\n2️⃣ Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante\n3️⃣ Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima\n4️⃣ Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana\n5️⃣ Bolivia recibió con orgullo a su selección de fútbol de talla baja\n6️⃣ Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-03.zip"
+}

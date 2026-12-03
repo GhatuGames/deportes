@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-02",
-  "fechaTexto": "miércoles 2 de diciembre de 2026",
-  "generado": "2026-12-02T13:46:26Z",
+  "fecha": "2026-12-03",
+  "fechaTexto": "jueves 3 de diciembre de 2026",
+  "generado": "2026-12-03T13:50:53Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, miércoles 2 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, jueves 3 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores",
-      "resumen": "La fecha 28 del torneo todos contra todos se pondrá en marcha este martes con dos partidos: ABB visitará a Real Oruro en un duelo clave por la permanencia, mientras que Real Potosí recibirá.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/abb-juega-mucho-oruro-real-potosi-quiere-acercarse-libertadores_1796130325",
+      "titular": "El Tigre tenía la victoria en las manos y cedió un empate en casa",
+      "resumen": "The Strongest y Nacional Potosí empataron esta noche (2-2) en juego disputado por la fecha 28 del certamen de la División Profesional del Fútbol boliviano. El plantel dirigido por Antonio.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/03/el-tigre-tenia-la-victoria-en-las-manos-y-cedio-un-empate-en-casa/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores (según El Deber)"
+      "alt": "El Tigre tenía la victoria en las manos y cedió un empate en casa (según El Diario)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "FC Universitario amarga a Real Potosí en la Villa Imperial",
-      "resumen": "FC Universitario ganó 1-0 en la Villa Imperial, alcanzó los 31 puntos y dejó atrás la preocupación por el descenso.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/fc-universitario-amarga-real-potosi-villa-imperial_1796179914",
+      "titular": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante",
+      "resumen": "Bolívar mantiene el ritmo en la recta final del torneo de la División Profesional del fútbol boliviano. Esta noche consiguió un valioso triunfo frente a Oriente Petrolero (3-1) en calidad.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/03/bolivar-hace-valer-su-jerarquia-y-somete-a-oriente-3-1-de-visitante/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "FC Universitario amarga a Real Potosí en la Villa Imperial (según El Deber)"
+      "alt": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante (según El Diario)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Guabirá y Tomayapo se perjudicaron con un empate (0-0)",
-      "resumen": "El Azucarero empató sin goles ante Real Tomayapo este martes en el estadio IV Centenario. El resultado mantiene a Guabirá en zona de clasificación internacional, aunque bajo presión.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/guabira-tomayapo-perjudicaron-empate-0-0_1796168189",
+      "titular": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima",
+      "resumen": "Los equipos paceños tuvieron una jornada de resultados importantes en la fecha 28 del torneo todos contra todos de la División Profesional. Always Ready goleó 6-0 a Blooming, The Strongest.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/always-ready-golea-the-strongest-asegura-libertadores-bolivar-gana-mantiene-cima/202612022339441000011.html",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Guabirá y Tomayapo se perjudicaron con un empate (0-0) (según El Deber)"
+      "alt": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima (según Opinión)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional",
-      "resumen": "Edmand Lara no escondió su sentimiento por Wilstermann. El vicepresidente del Estado apareció con la camiseta del ‘Rojo’ y escudo al pecho, para felicitar al ‘Hércules’ por la conquista.",
-      "medio": "Opinión",
-      "url": "https://www.opinion.com.bo/deportes/lara-festeja-titulo-wilster-lanza-mensaje-regreso-liga-profesional/20261201155624999948.html",
+      "titular": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana",
+      "resumen": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana.",
+      "medio": "Montero Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0tsampxRHQzd3JaQjJwQVRaYXVocVlsbEZiVWl1aFFqR1lWRG5OQnVrTW0ydTJBSEc4Tm90M1UydDN3RWxYQTA5alNkOHBfOHVzanpuMU1zQ19FMlg2Z3ZYaFBFNVBTTU1zRnFBWFRnZUNvWWYxejJlMGJMY01rcXZ1SDcxdEhSd1RobV9SR093Q1o2VUNKekZheENvUnF0bTV5Qnh3VUE0dV9Vai1vTUIwMi1lVWxtMmFMb0RRS21OaGpQYWp2Ym1PNi0?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional (según Opinión)"
+      "alt": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana (según Montero Noticias)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto",
-      "resumen": "El seleccionado nacional quedó entre las cuatro mejores del torneo, en una campaña que combinó buenos resultados deportivos con dificultades económicas y una polémica que marcó su despedida.",
+      "titular": "Bolivia recibió con orgullo a su selección de fútbol de talla baja",
+      "resumen": "El combinado nacional arribó este miércoles al aeropuerto de Viru Viru luego de ubicarse entre las cuatro mejores selecciones del planeta en Marruecos.",
       "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/la-verde-de-talla-baja-vuelve-tras-un-mundial-inolvidable-cuando-llega-a-bolivia-2026121143755",
+      "url": "https://www.reduno.com.bo/deportes/bolivia-recibio-con-orgullo-a-su-seleccion-de-futbol-de-talla-baja-2026122202135",
       "etiqueta": "La Verde · Talla baja",
-      "alt": "La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto (según Red Uno)"
+      "alt": "Bolivia recibió con orgullo a su selección de fútbol de talla baja (según Red Uno)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”",
-      "resumen": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”.",
-      "medio": "TN",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYkQ5QUtmaUdMdnpCcmV5SVdoby1jdkYtOGxsb0lmR095UHVZSjBmR3dBNnJoUlM1ZTdRTjZ4VEloZDBGaDhjQVRkTU1uSnFfc25sSkZfazJjalA4bnV0YWEyUnpKaVdxT3NoMURPaGVXdGE0X2VBVjhQaGhiQTJiNnRaUFhZM0dyMWYwTHhha25BMEQ1WC1COGV0YVVSUHBVOFZpekhiS2RyN3EzYVpuUWg0OC1SOEExdXVEcUItamZyRExoSXo5ekx3MmpMMkRldWxsdjkzOFRHQWtnaGxTMXNtcU82czI3NGhlTng0WV9KZ21CTGwwZDR3bzfSAZACQVVfeXFMT3hpWi14NDZMWXNUYWl6SmQwQ3JVQnh0Vk9DWjZscmk2TkJrUUgxZUFaZm82UnhEYVE3Rnh1SVdsZk9GeEZES0ZReGxHeUdKUVhWUmFsQXBQam96aTJPdlRJamdySWYxclF2T29GQ1lYVk9xVHVTZm5Dc09ZMjQ2OENWXzM4OE1MVUlMS0FnRDVXdkhoM0xVb0VubWJIS09SbFdxTEc0UnVWejRWampzSjB2Nk0zSXdGWmtnVzFNQWkydThtaGpSbEpXQzE1RmlwVnRjREd1aVpyclFNSVFTZnJMdEhfQXBScHRiTjBWbXhwQXN5dkptUGdWRnhtRUJRWXpjR0hjU1YyQ252QUp0TWM?oc=5",
+      "titular": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico",
+      "resumen": "El exjugador, que militó en las filas del Mallorca, falleció este miércoles a los 58 años.",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/deportes/futbol/muere-palhinha-tres-veces-campeon-libertadores-idolo-sao-paulo-tras-sufrir-un-accidente-trafico_7068922_0.html",
       "etiqueta": "Copas",
-      "alt": "Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera” (según TN)"
+      "alt": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico (según 20minutos)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 2 de diciembre de 2026\n\n1️⃣ ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores\n2️⃣ FC Universitario amarga a Real Potosí en la Villa Imperial\n3️⃣ Guabirá y Tomayapo se perjudicaron con un empate (0-0)\n4️⃣ Lara festeja el título de Wilster y lanza un mensaje de regreso a la liga profesional\n5️⃣ La Verde de talla baja vuelve a Bolivia tras lograr el cuarto puesto\n6️⃣ Jugó en River, fue campeón de la Copa Libertadores con Palmeiras y palpitó la Recopa contra Boca: “Toda mi familia es bostera”\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #CopaLibertadores #BocaJuniors",
-  "zip": "ghatu-deportes-carrusel-2026-12-02.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\njueves 3 de diciembre de 2026\n\n1️⃣ El Tigre tenía la victoria en las manos y cedió un empate en casa\n2️⃣ Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante\n3️⃣ Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima\n4️⃣ Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana\n5️⃣ Bolivia recibió con orgullo a su selección de fútbol de talla baja\n6️⃣ Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-03.zip"
 }
