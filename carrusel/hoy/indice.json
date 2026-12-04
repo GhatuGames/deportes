@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-03",
-  "fechaTexto": "jueves 3 de diciembre de 2026",
-  "generado": "2026-12-03T13:50:53Z",
+  "fecha": "2026-12-04",
+  "fechaTexto": "viernes 4 de diciembre de 2026",
+  "generado": "2026-12-04T13:01:57Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, jueves 3 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, viernes 4 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "El Tigre tenía la victoria en las manos y cedió un empate en casa",
-      "resumen": "The Strongest y Nacional Potosí empataron esta noche (2-2) en juego disputado por la fecha 28 del certamen de la División Profesional del Fútbol boliviano. El plantel dirigido por Antonio.",
+      "titular": "¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón",
+      "resumen": "Con 64 puntos cada uno a y apenas dos fechas para cerrar el telón, Bolívar y Always Ready protagonizan el desenlace más dramático de la Liga de la División Profesional 2026, cuando.",
       "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/03/el-tigre-tenia-la-victoria-en-las-manos-y-cedio-un-empate-en-casa/",
+      "url": "https://www.eldiario.net/portal/2026/12/04/bolivar-o-always-un-minimo-parpadeo-define-al-campeon/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "El Tigre tenía la victoria en las manos y cedió un empate en casa (según El Diario)"
+      "alt": "¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón (según El Diario)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante",
-      "resumen": "Bolívar mantiene el ritmo en la recta final del torneo de la División Profesional del fútbol boliviano. Esta noche consiguió un valioso triunfo frente a Oriente Petrolero (3-1) en calidad.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/03/bolivar-hace-valer-su-jerarquia-y-somete-a-oriente-3-1-de-visitante/",
+      "titular": "Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional",
+      "resumen": "El empate por 1-1 en Cochabamba también benefició a Guabirá, que mantiene su ventaja de dos puntos sobre el conjunto chuquisaqueño en la lucha por la Sudamericana.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/aurora-independiente-igualan-oriente-asegura-clasificacion-torneo-internacional_1796350723",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante (según El Diario)"
+      "alt": "Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima",
-      "resumen": "Los equipos paceños tuvieron una jornada de resultados importantes en la fecha 28 del torneo todos contra todos de la División Profesional. Always Ready goleó 6-0 a Blooming, The Strongest.",
-      "medio": "Opinión",
-      "url": "https://www.opinion.com.bo/deportes/always-ready-golea-the-strongest-asegura-libertadores-bolivar-gana-mantiene-cima/202612022339441000011.html",
+      "titular": "San Antonio vence y deja a GV San José con un pie fuera de la División Profesional",
+      "resumen": "El conjunto orureño cayó por 2-1 en Cochabamba, encadenó su quinta derrota consecutiva y quedó al borde del descenso directo, cuando restan apenas dos fechas para el cierre del campeonato.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/san-antonio-vence-deja-gv-san-jose-pie-fuera-division-profesional_1796334734",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima (según Opinión)"
+      "alt": "San Antonio vence y deja a GV San José con un pie fuera de la División Profesional (según El Deber)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana",
-      "resumen": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana.",
-      "medio": "Montero Noticias",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0tsampxRHQzd3JaQjJwQVRaYXVocVlsbEZiVWl1aFFqR1lWRG5OQnVrTW0ydTJBSEc4Tm90M1UydDN3RWxYQTA5alNkOHBfOHVzanpuMU1zQ19FMlg2Z3ZYaFBFNVBTTU1zRnFBWFRnZUNvWWYxejJlMGJMY01rcXZ1SDcxdEhSd1RobV9SR093Q1o2VUNKekZheENvUnF0bTV5Qnh3VUE0dV9Vai1vTUIwMi1lVWxtMmFMb0RRS21OaGpQYWp2Ym1PNi0?oc=5",
+      "titular": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva",
+      "resumen": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva.",
+      "medio": "Abya Yala Tv",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0dBeUFLU2ZMMXA1VWw4aGhkTVhVeVpyUl9IRV9qXzFMUnZ3V1dFRk0tRlhRWEpLcWV2OFJHVWllemR1UlMzMlhDY3hsNUZLZThDc0RQaTNTeTViOXhVX1dPaFVQcXlGSmVsUjBGdUViYldlQm5kMXVjcFMyVnZQV2hGbGRBZDRhM1lfZzZ3YURrTmNoVzZmZmNUY21wRVFyY29QbTdObi0xYmM?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana (según Montero Noticias)"
+      "alt": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva (según Abya Yala Tv)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Bolivia recibió con orgullo a su selección de fútbol de talla baja",
-      "resumen": "El combinado nacional arribó este miércoles al aeropuerto de Viru Viru luego de ubicarse entre las cuatro mejores selecciones del planeta en Marruecos.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/bolivia-recibio-con-orgullo-a-su-seleccion-de-futbol-de-talla-baja-2026122202135",
+      "titular": "“Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja",
+      "resumen": "Los integrantes de la selección boliviana de talla baja visitaron los estudios de EL DEBER y DIEZ, donde expresaron su orgullo por el histórico cuarto lugar conseguido en el Mundial.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/nos-querian-afuera-julio-lavadenz-denuncia-irregularidades-mundial-talla-baja_1796336451",
       "etiqueta": "La Verde · Talla baja",
-      "alt": "Bolivia recibió con orgullo a su selección de fútbol de talla baja (según Red Uno)"
+      "alt": "“Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja (según El Deber)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico",
-      "resumen": "El exjugador, que militó en las filas del Mallorca, falleció este miércoles a los 58 años.",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/deportes/futbol/muere-palhinha-tres-veces-campeon-libertadores-idolo-sao-paulo-tras-sufrir-un-accidente-trafico_7068922_0.html",
+      "titular": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años",
+      "resumen": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años.",
+      "medio": "El Universo",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZlNvZlFzRllzU1FVVk5oZWVrNnpvV1VQaUFuenRZOV9UZEdUbF9hcmlXak5hZTdXVGNiYnRVZ0ozRVo4cjRhNktWN0JLbG5fS05WLVV4ZEk5NGs4dUtqeG9obDRxMVRWSlppUDZhRllZMXdCTk0xRzRFNHM2M0tRbEdRZTRpX0pFMFBxUmJxNGthaUFUaEs0YUVDZW5kNl9Nd3lubnhQZ2ZDT0dsYnJoQlN2OEFXQnQ3Q2h3Yi05bnJnNll1SlZQMHVTSVFSek1ESzZKNDNxNVFCY3pfdE02VGJESVQxa0QtcnlmemZnMm5GSUHSAYcCQVVfeXFMT3c5cmd3SjVwSmpmMzBpcWpjQktyS2t4eUxObFd5MU5ORF9BNklBZWRhUXRsb0M5SUZxY1RSNWw4X0hlbFBtMDB3QXBaOW0yTUZMRHVEN0FtTXhqeXUzNjBIQnpISEZZNVNZd3hIWHN2UGtSUVFrRWswdlRCT0R0X1NpS1o2SmpkUTcxMHB3U0lPdGJRaHNpVE9pVGhXWmpmRDNMSXBqUGdxTFBSbFZndEd0dFlMWVpjbU40VjBObEF0SnlDZW1wa0Z4aHlqX21KQ29jLWRQdVd4NVNuVS02ak1MOWVIbW02aXBucWNnMU9zdDVSdExsNVUwSmJBa3F1UFJJYkxod2s?oc=5",
       "etiqueta": "Copas",
-      "alt": "Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico (según 20minutos)"
+      "alt": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años (según El Universo)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\njueves 3 de diciembre de 2026\n\n1️⃣ El Tigre tenía la victoria en las manos y cedió un empate en casa\n2️⃣ Bolívar hace valer su jerarquía y somete a Oriente (3-1) de visitante\n3️⃣ Always Ready golea, The Strongest asegura Libertadores, Bolívar gana y se mantiene en la cima\n4️⃣ Guabirá rescata un punto en Tarija y se mete en zona de clasificación a la Copa Sudamericana\n5️⃣ Bolivia recibió con orgullo a su selección de fútbol de talla baja\n6️⃣ Muere Palhinha, tres veces campeón de la Libertadores e ídolo del Sao Paulo, tras sufrir un accidente de tráfico\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
-  "zip": "ghatu-deportes-carrusel-2026-12-03.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nviernes 4 de diciembre de 2026\n\n1️⃣ ¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón\n2️⃣ Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional\n3️⃣ San Antonio vence y deja a GV San José con un pie fuera de la División Profesional\n4️⃣ The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva\n5️⃣ “Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja\n6️⃣ De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2026-12-04.zip"
 }
