@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-05",
+  "fechaTexto": "sábado 5 de diciembre de 2026",
+  "generado": "2026-12-05T12:47:21Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 5 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón",
+      "resumen": "Con 64 puntos cada uno a y apenas dos fechas para cerrar el telón, Bolívar y Always Ready protagonizan el desenlace más dramático de la Liga de la División Profesional 2026, cuando.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/04/bolivar-o-always-un-minimo-parpadeo-define-al-campeon/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO",
+      "resumen": "El fútbol cruceño está a poco de contar con un nuevo representante en la División Profesional, Este sábado 5 de diciembre, desde las 15:00 en el estadio Ramón “Tahuichi” Aguilera Costas.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/i-n-san-juan-fc-esta-a-un-paso-del-profesionalismo/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO (según El Diario)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "GV San José es el virtual descendido",
+      "resumen": "El club Gualberto Villarroel San José se encuentra al borde del descenso directo en la División Profesional, porque ocupa el último puesto en la tabla de posiciones con 20 puntos en 28.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/gv-san-jose-es-el-virtual-descendido/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "GV San José es el virtual descendido (según El Diario)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Seis clubes aseguran boleto internacional",
+      "resumen": "Con 28 jornadas disputadas y solo seis puntos en juego en el campeonato todos contra todos de la División Profesional 2026, el mapa de clasificación a los torneos de la Conmebol comienza.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/seis-clubes-aseguran-boleto-internacional/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Seis clubes aseguran boleto internacional (según El Diario)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo",
+      "resumen": "La selección boliviana como equipo colectivo no fue sancionada para participar en futuros certámenes de la Federación Internacional de Fútbol de Talla Baja (FIFTB) por no presentarse.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/talla-baja-de-bolivia-elude-sancion-internacional-de-fiftb-como-equipo/",
+      "etiqueta": "La Verde · Talla baja",
+      "alt": "TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo (según El Diario)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\"",
+      "resumen": "Una de las figuras del Palmeiras campeón de América contó lo difícil que fue su breve paso por el Barsa y la mala relación que tuvo con Xavi: \"Solo me hablaba para decirme buenos días\".",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/futbol-internacional/america/vitorroque-revelacion-paso-barcelona-peor-epoca-carrera-xavi-palmeiras_0_sz6oNBd8wr.html",
+      "etiqueta": "Copas",
+      "alt": "La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\" (según Olé)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 5 de diciembre de 2026\n\n1️⃣ ¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón\n2️⃣ I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO\n3️⃣ GV San José es el virtual descendido\n4️⃣ Seis clubes aseguran boleto internacional\n5️⃣ TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo\n6️⃣ La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\"\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-05.zip"
+}

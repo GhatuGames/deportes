@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-04",
-  "fechaTexto": "viernes 4 de diciembre de 2026",
-  "generado": "2026-12-04T13:01:57Z",
+  "fecha": "2026-12-05",
+  "fechaTexto": "sábado 5 de diciembre de 2026",
+  "generado": "2026-12-05T12:47:21Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, viernes 4 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 5 de diciembre de 2026"
     },
     {
       "n": 2,
@@ -25,56 +25,56 @@
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional",
-      "resumen": "El empate por 1-1 en Cochabamba también benefició a Guabirá, que mantiene su ventaja de dos puntos sobre el conjunto chuquisaqueño en la lucha por la Sudamericana.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/aurora-independiente-igualan-oriente-asegura-clasificacion-torneo-internacional_1796350723",
+      "titular": "I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO",
+      "resumen": "El fútbol cruceño está a poco de contar con un nuevo representante en la División Profesional, Este sábado 5 de diciembre, desde las 15:00 en el estadio Ramón “Tahuichi” Aguilera Costas.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/i-n-san-juan-fc-esta-a-un-paso-del-profesionalismo/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional (según El Deber)"
+      "alt": "I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO (según El Diario)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "San Antonio vence y deja a GV San José con un pie fuera de la División Profesional",
-      "resumen": "El conjunto orureño cayó por 2-1 en Cochabamba, encadenó su quinta derrota consecutiva y quedó al borde del descenso directo, cuando restan apenas dos fechas para el cierre del campeonato.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/san-antonio-vence-deja-gv-san-jose-pie-fuera-division-profesional_1796334734",
+      "titular": "GV San José es el virtual descendido",
+      "resumen": "El club Gualberto Villarroel San José se encuentra al borde del descenso directo en la División Profesional, porque ocupa el último puesto en la tabla de posiciones con 20 puntos en 28.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/gv-san-jose-es-el-virtual-descendido/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "San Antonio vence y deja a GV San José con un pie fuera de la División Profesional (según El Deber)"
+      "alt": "GV San José es el virtual descendido (según El Diario)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva",
-      "resumen": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva.",
-      "medio": "Abya Yala Tv",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0dBeUFLU2ZMMXA1VWw4aGhkTVhVeVpyUl9IRV9qXzFMUnZ3V1dFRk0tRlhRWEpLcWV2OFJHVWllemR1UlMzMlhDY3hsNUZLZThDc0RQaTNTeTViOXhVX1dPaFVQcXlGSmVsUjBGdUViYldlQm5kMXVjcFMyVnZQV2hGbGRBZDRhM1lfZzZ3YURrTmNoVzZmZmNUY21wRVFyY29QbTdObi0xYmM?oc=5",
+      "titular": "Seis clubes aseguran boleto internacional",
+      "resumen": "Con 28 jornadas disputadas y solo seis puntos en juego en el campeonato todos contra todos de la División Profesional 2026, el mapa de clasificación a los torneos de la Conmebol comienza.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/seis-clubes-aseguran-boleto-internacional/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva (según Abya Yala Tv)"
+      "alt": "Seis clubes aseguran boleto internacional (según El Diario)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "“Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja",
-      "resumen": "Los integrantes de la selección boliviana de talla baja visitaron los estudios de EL DEBER y DIEZ, donde expresaron su orgullo por el histórico cuarto lugar conseguido en el Mundial.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/nos-querian-afuera-julio-lavadenz-denuncia-irregularidades-mundial-talla-baja_1796336451",
+      "titular": "TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo",
+      "resumen": "La selección boliviana como equipo colectivo no fue sancionada para participar en futuros certámenes de la Federación Internacional de Fútbol de Talla Baja (FIFTB) por no presentarse.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/05/talla-baja-de-bolivia-elude-sancion-internacional-de-fiftb-como-equipo/",
       "etiqueta": "La Verde · Talla baja",
-      "alt": "“Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja (según El Deber)"
+      "alt": "TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo (según El Diario)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años",
-      "resumen": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años.",
-      "medio": "El Universo",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZlNvZlFzRllzU1FVVk5oZWVrNnpvV1VQaUFuenRZOV9UZEdUbF9hcmlXak5hZTdXVGNiYnRVZ0ozRVo4cjRhNktWN0JLbG5fS05WLVV4ZEk5NGs4dUtqeG9obDRxMVRWSlppUDZhRllZMXdCTk0xRzRFNHM2M0tRbEdRZTRpX0pFMFBxUmJxNGthaUFUaEs0YUVDZW5kNl9Nd3lubnhQZ2ZDT0dsYnJoQlN2OEFXQnQ3Q2h3Yi05bnJnNll1SlZQMHVTSVFSek1ESzZKNDNxNVFCY3pfdE02VGJESVQxa0QtcnlmemZnMm5GSUHSAYcCQVVfeXFMT3c5cmd3SjVwSmpmMzBpcWpjQktyS2t4eUxObFd5MU5ORF9BNklBZWRhUXRsb0M5SUZxY1RSNWw4X0hlbFBtMDB3QXBaOW0yTUZMRHVEN0FtTXhqeXUzNjBIQnpISEZZNVNZd3hIWHN2UGtSUVFrRWswdlRCT0R0X1NpS1o2SmpkUTcxMHB3U0lPdGJRaHNpVE9pVGhXWmpmRDNMSXBqUGdxTFBSbFZndEd0dFlMWVpjbU40VjBObEF0SnlDZW1wa0Z4aHlqX21KQ29jLWRQdVd4NVNuVS02ak1MOWVIbW02aXBucWNnMU9zdDVSdExsNVUwSmJBa3F1UFJJYkxod2s?oc=5",
+      "titular": "La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\"",
+      "resumen": "Una de las figuras del Palmeiras campeón de América contó lo difícil que fue su breve paso por el Barsa y la mala relación que tuvo con Xavi: \"Solo me hablaba para decirme buenos días\".",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/futbol-internacional/america/vitorroque-revelacion-paso-barcelona-peor-epoca-carrera-xavi-palmeiras_0_sz6oNBd8wr.html",
       "etiqueta": "Copas",
-      "alt": "De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años (según El Universo)"
+      "alt": "La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\" (según Olé)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nviernes 4 de diciembre de 2026\n\n1️⃣ ¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón\n2️⃣ Aurora e Independiente igualan y Oriente asegura su clasificación a un torneo internacional\n3️⃣ San Antonio vence y deja a GV San José con un pie fuera de la División Profesional\n4️⃣ The Strongest empata 2-2 con Nacional Potosí y sella su Libertadores 16 consecutiva\n5️⃣ “Nos querían afuera”: Julio Lavadenz denuncia irregularidades en el Mundial de Talla Baja\n6️⃣ De campeón de la Copa Libertadores a la serie B de Brasil: el vertiginoso desplome de Botafogo en apenas dos años\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #SanAntonio",
-  "zip": "ghatu-deportes-carrusel-2026-12-04.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 5 de diciembre de 2026\n\n1️⃣ ¿Bolívar o ALWAYS? un mínimo parpadeo define al campeón\n2️⃣ I.N. san juan FC ESTÁ A UN PASO DEL PROFESIONALISMO\n3️⃣ GV San José es el virtual descendido\n4️⃣ Seis clubes aseguran boleto internacional\n5️⃣ TALLA BAJA de Bolivia elude sanción internacional de FIFTB como equipo\n6️⃣ La fuerte revelación de un campeón de la Libertadores sobre su paso por el Barcelona: \"Fue la peor época de mi carrera\"\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-05.zip"
 }
