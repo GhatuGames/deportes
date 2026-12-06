@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-06",
+  "fechaTexto": "domingo 6 de diciembre de 2026",
+  "generado": "2026-12-06T12:44:49Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, domingo 6 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Real Tomayapo se salva y desciende a GV San José",
+      "resumen": "Real Tomayapo consiguió un triunfo vital ayer al imponerse 0-1 como visitante sobre Totora Real Oruro, en el arranque de la fecha 29 de la División Profesional. Con este resultado.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/06/real-tomayapo-se-salva-y-desciende-a-gv-san-jose/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Real Tomayapo se salva y desciende a GV San José (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Cuatro equipos cruceños jugarán en la División Profesional en 2027",
+      "resumen": "El campeón de la Copa Simón Bolívar será el nuevo representante cruceño en la máxima categoría del fútbol boliviano.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/cuatro-equipos-crucenos-jugaran-en-la-division-profesional-en-2027-20261205173521",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Cuatro equipos cruceños jugarán en la División Profesional en 2027 (según Red Uno)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "¡San Juan es campeón de la Copa Simón Bolívar y asciende a la División Profesional!",
+      "resumen": "El conjunto cruceño goleó por 3-0 a Mineros de Potosí en el Tahuichi, ganó con un global de 5-2 y selló su ascenso a la máxima categoría del fútbol boliviano.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/san-juan-campeon-copa-simon-bolivar-asciende-division-profesional_1796505547",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "¡San Juan es campeón de la Copa Simón Bolívar y asciende a la División Profesional! (según El Deber)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "🔴En vivo: San Juan golea 3-0 a Mineros por la Simón Bolívar",
+      "resumen": "El equipo cruceño toma ventaja en la definición y se acerca al objetivo de conquistar el ascenso a la División Profesional.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/en-vivo-imparable-san-juan-golea-3-0-en-la-final-de-la-simon-bolivar-20261205133600",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "🔴En vivo: San Juan golea 3-0 a Mineros por la Simón Bolívar (según Red Uno)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Idioma, comida y desgaste: las barreras que superó Bolivia de Talla Baja para brillar en Marruecos",
+      "resumen": "Idioma, comida y desgaste: las barreras que superó Bolivia de Talla Baja para brillar en Marruecos.",
+      "medio": "Erbol",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUtqWG9BRlVFNnJGLURjTkpQc3QtaG1fTkVzSlVwaGRBZjhmMjdqLXljSlhiUHljTTEzaHdQeFBQd2MtYXo4QVBkUENHZDBlTEp1X0psV05reWFtenhNU19tWUpLcUJ3R3VIWmhHYmNCNDNjVEstdGJTYjRMaFRSUlpGZmFvQmxlVU9lV3VKNVBYa0pXUmNIVEd5aERCcGVkRThpa2NoUy1zazZKdUpBOEhMZHdXd28wRWJFVw?oc=5",
+      "etiqueta": "La Verde · Talla baja",
+      "alt": "Idioma, comida y desgaste: las barreras que superó Bolivia de Talla Baja para brillar en Marruecos (según Erbol)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman",
+      "resumen": "En el cierre de un 2026 complejo, el equipo de Leonardo Ponzio mantiene las chances de ser campeón y de entrar a la Libertadores 2027.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/river-plate/river-semifinales-independiente-monumental_0_Sbo1XXDRIv.html",
+      "etiqueta": "Copas",
+      "alt": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman (según Olé)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\ndomingo 6 de diciembre de 2026\n\n1️⃣ Real Tomayapo se salva y desciende a GV San José\n2️⃣ Cuatro equipos cruceños jugarán en la División Profesional en 2027\n3️⃣ ¡San Juan es campeón de la Copa Simón Bolívar y asciende a la División Profesional!\n4️⃣ 🔴En vivo: San Juan golea 3-0 a Mineros por la Simón Bolívar\n5️⃣ Idioma, comida y desgaste: las barreras que superó Bolivia de Talla Baja para brillar en Marruecos\n6️⃣ River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-06.zip"
+}
