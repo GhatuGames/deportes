@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-07",
+  "fechaTexto": "lunes 7 de diciembre de 2026",
+  "generado": "2026-12-07T12:54:47Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, lunes 7 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Guabirá golpeó de entrada, venció a ABB y dejó a Blooming sin premio internacional",
+      "resumen": "El Azucarero ganó 2-0 en Montero, llegó a 40 puntos y dio un paso importante hacia la Copa Sudamericana. El resultado también dejó a Blooming sin posibilidades matemáticas de conseguir.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/guabira-golpeo-entrada-vencio-abb-dejo-blooming-premio-internacional_1796597148",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Guabirá golpeó de entrada, venció a ABB y dejó a Blooming sin premio internacional (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Santa Cruz suma cuatro representantes en la División Profesional",
+      "resumen": "Con el ascenso de San Juan FC como campeón de la Copa Simón Bolívar 2026, el departamento cruceño tendrá cuatro representantes en la máxima categoría desde enero de 2027, junto a Oriente.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/santa-cruz-suma-cuatro-representantes-division-profesional_1796585768",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Santa Cruz suma cuatro representantes en la División Profesional (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Real Tomayapo se salva y desciende a GV San José",
+      "resumen": "Real Tomayapo consiguió un triunfo vital ayer al imponerse 0-1 como visitante sobre Totora Real Oruro, en el arranque de la fecha 29 de la División Profesional. Con este resultado.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/06/real-tomayapo-se-salva-y-desciende-a-gv-san-jose/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Real Tomayapo se salva y desciende a GV San José (según El Diario)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "GV San José desciende y deja la División Profesional",
+      "resumen": "La victoria de Real Tomayapo ante Totora Real Oruro sentenció la suerte del equipo orureño, que ya no tiene posibilidades matemáticas de salvarse, pese a que le quedan dos partidos.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/gv-san-jose-desciende-deja-division-profesional_1796585698",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "GV San José desciende y deja la División Profesional (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "La corona en juego: Bolívar recibe a aurora con la mira en el alto",
+      "resumen": "El campeonato de la División Profesional entra en su recta más dramática. Esta tarde, desde las 16:00 en jornada unificada, Bolívar y Always Ready protagonizarán un mano a mano vibrante.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/06/la-corona-en-juego-bolivar-recibe-a-aurora-con-la-mira-en-el-alto/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "La corona en juego: Bolívar recibe a aurora con la mira en el alto (según El Diario)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Sportivo Luqueño, campeón de la Copa Libertadores de fútbol playa - Polideportivo",
+      "resumen": "Sportivo Luqueño, campeón de la Copa Libertadores de fútbol playa - Polideportivo.",
+      "medio": "ABC Color",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUhIS0ZzU2VPWjBSMll2Z2c1QVlyMHF4VXVFZnMtVmlvZlJKTi1DRmRab29RR0daTlhlOUFDZUtJWlNTSC1ZOXVyQVZnUjloX043b0d3R0dFWFpnNnEwRFNUSVVzaUxJVG1lTS03WEJkVXFUQjUzck83WDl2RWt4bWJHZW8ycmhCOVJ2blBpdllsWWQ0cDd6Y2xURHJmcDJjSDg2dzVBempNTG5tU2tualZjY29PLXd2MVVXRUwxZw?oc=5",
+      "etiqueta": "Copas",
+      "alt": "Sportivo Luqueño, campeón de la Copa Libertadores de fútbol playa - Polideportivo (según ABC Color)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nlunes 7 de diciembre de 2026\n\n1️⃣ Guabirá golpeó de entrada, venció a ABB y dejó a Blooming sin premio internacional\n2️⃣ Santa Cruz suma cuatro representantes en la División Profesional\n3️⃣ Real Tomayapo se salva y desciende a GV San José\n4️⃣ GV San José desciende y deja la División Profesional\n5️⃣ La corona en juego: Bolívar recibe a aurora con la mira en el alto\n6️⃣ Sportivo Luqueño, campeón de la Copa Libertadores de fútbol playa - Polideportivo\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #Bolívar #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-07.zip"
+}
