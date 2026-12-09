@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-09",
+  "fechaTexto": "miércoles 9 de diciembre de 2026",
+  "generado": "2026-12-09T13:14:46Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 9 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto",
+      "resumen": "La División Profesional bajará el telón este fin de semana con dos definiciones pendientes: Bolívar y Always Ready lucharán por el título, mientras que Real Tomayapo y ABB buscarán evitar.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/ultima-fecha-infarto-asi-definiran-campeon-descenso-indirecto_1796736638",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años",
+      "resumen": "La victoria de Real Potosí por 0-2 ante Blooming terminó con las posibilidades del equipo refinero de pelear por un cupo a la Copa Libertadores como Bolivia 4.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/oriente-queda-libertadores-volvera-sudamericana-despues-cuatro-anos_1796734655",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Mineros se prepara para jugar por el ascenso a la División Profesional",
+      "resumen": "Mineros se prepara para jugar por el ascenso a la División Profesional.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejBpMjdKU2kyY3U1dEd1VFNjWndOeXNESFRsa21UZ1dBTmRNbUNwdDNTcWo1N0ZxVnVxelhnMzAwaXJaWGd0ckFCb3NraFVJYld0SUMxSFdUTWwzd3RmYktJc094MzkyeHdlZzFCejdVWmNGcmRSWFpIMEdtYUdpeEVVcEdXQWFleGJEalI5V2FrQThMS3NNaUN4VEU5NWtGM2xqMjJ1NVVQZzZfUDR1alRlRQ?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Mineros se prepara para jugar por el ascenso a la División Profesional (según El Potosí)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores",
+      "resumen": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores.",
+      "medio": "La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckktN1ozVlhhMHRBaDdsUEJGN200OFdkRUxDNGN5UVRqWmRUU2gxMXZscktCSDJ2bjMxQV9wQkhIdTZzWkJHS3R1QXg4WGdfREVKYUQzdW9SdkQxenROTXJJTWlGZDVSY1JHZTJ3aERtY2VhZFNZUXQ5c3hZV1RHWlAxMGwzbW9qX2V6OXhOX3RKYVItZjg0dnkzbVk?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores (según La Patria Bolivia)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "El futuro de Villegas no está en la agenda del fútbol esta semana",
+      "resumen": "El futuro de Villegas no está en la agenda del fútbol esta semana.",
+      "medio": "Brújula Digital",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhJMnE5R0JBQVpTMlZNaFBHT0tOaDRnckRfclB5bm9MaHhjeHhWb0NScWpRTDE4UWlqSXhRb3l4bUhUR0RXdnlBdXNFd2stSnR4QkFPOG1zM2preDAxTlVXYlRsLXh6bzNsbTRIMWpZVHJWdlgyTkdwSFpITG56Zk90dkJ5bmxqVUs2VG9wOG5Cbl9WOHpyNHFEOWwxVVl2N0dYWXExU1NTai13cFQ1cnprNXhCN0lyT2pV?oc=5",
+      "etiqueta": "La Verde",
+      "alt": "El futuro de Villegas no está en la agenda del fútbol esta semana (según Brújula Digital)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "El “Turco” Mohamed examina a Palmeiras",
+      "resumen": "El extrenador del Celta, ahora en el Toluca, se mide al campeón de la Libertadores en cuartos de final de la Copa Intercontinental. El PSG espera en la final.",
+      "medio": "AS",
+      "url": "https://as.com/futbol/internacional/el-turco-mohamed-examina-a-palmeiras-f202612-n/",
+      "etiqueta": "Copas",
+      "alt": "El “Turco” Mohamed examina a Palmeiras (según AS)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 9 de diciembre de 2026\n\n1️⃣ Última fecha de infarto: así se definirán el campeón y el descenso indirecto\n2️⃣ Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años\n3️⃣ Mineros se prepara para jugar por el ascenso a la División Profesional\n4️⃣ Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores\n5️⃣ El futuro de Villegas no está en la agenda del fútbol esta semana\n6️⃣ El “Turco” Mohamed examina a Palmeiras\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-09.zip"
+}

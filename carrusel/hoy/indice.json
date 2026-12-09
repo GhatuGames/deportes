@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-08",
-  "fechaTexto": "martes 8 de diciembre de 2026",
-  "generado": "2026-12-08T12:59:07Z",
+  "fecha": "2026-12-09",
+  "fechaTexto": "miércoles 9 de diciembre de 2026",
+  "generado": "2026-12-09T13:14:46Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, martes 8 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 9 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Independiente pierde en casa y Guabirá festeja su clasificación a la Sudamericana",
-      "resumen": "El chuquisaqueño cayó 5-3 en casa frente a un equipo alterno de The Strongest “reforzado” con algunos titulares y desperdició las chances que tenía. El Rojo de Montero está de nuevo.",
+      "titular": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto",
+      "resumen": "La División Profesional bajará el telón este fin de semana con dos definiciones pendientes: Bolívar y Always Ready lucharán por el título, mientras que Real Tomayapo y ABB buscarán evitar.",
       "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/independiente-pierde-casa-guabira-festeja-clasificacion-sudamericana_1796692972",
+      "url": "https://eldeber.com.bo/deportes/ultima-fecha-infarto-asi-definiran-campeon-descenso-indirecto_1796736638",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Independiente pierde en casa y Guabirá festeja su clasificación a la Sudamericana (según El Deber)"
+      "alt": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto (según El Deber)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Pontons revela los planes de San Juan para su debut en la División Profesional",
-      "resumen": "El dirigente del club cruceño explicó cómo planificaron el ascenso desde su participación en torneos provinciales. También adelantó que buscarán mantener una planilla acorde.",
+      "titular": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años",
+      "resumen": "La victoria de Real Potosí por 0-2 ante Blooming terminó con las posibilidades del equipo refinero de pelear por un cupo a la Copa Libertadores como Bolivia 4.",
       "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/pontons-revela-planes-san-juan-debut-division-profesional_1796664093",
+      "url": "https://eldeber.com.bo/deportes/oriente-queda-libertadores-volvera-sudamericana-despues-cuatro-anos_1796734655",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Pontons revela los planes de San Juan para su debut en la División Profesional (según El Deber)"
+      "alt": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "San Juan FC. la ‘Naranja mecánica’ del norte cruceño",
-      "resumen": "Jorge Pontons, presidente de San Juan FC, cumplió ascendiendo a la División Profesional 2027, luego de una campaña ideal en Copa Simón Bolívar temporada 2026.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/san-juan-fc-naranja-mecanica-norte-cruceno_1796649480",
+      "titular": "Mineros se prepara para jugar por el ascenso a la División Profesional",
+      "resumen": "Mineros se prepara para jugar por el ascenso a la División Profesional.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejBpMjdKU2kyY3U1dEd1VFNjWndOeXNESFRsa21UZ1dBTmRNbUNwdDNTcWo1N0ZxVnVxelhnMzAwaXJaWGd0ckFCb3NraFVJYld0SUMxSFdUTWwzd3RmYktJc094MzkyeHdlZzFCejdVWmNGcmRSWFpIMEdtYUdpeEVVcEdXQWFleGJEalI5V2FrQThMS3NNaUN4VEU5NWtGM2xqMjJ1NVVQZzZfUDR1alRlRQ?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "San Juan FC. la ‘Naranja mecánica’ del norte cruceño (según El Deber)"
+      "alt": "Mineros se prepara para jugar por el ascenso a la División Profesional (según El Potosí)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Guabirá derrotó 2-0 a ABB y queda a un paso de la Copa Sudamericana",
-      "resumen": "Guabirá derrotó 2-0 a ABB y queda a un paso de la Copa Sudamericana.",
-      "medio": "Montero Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3ExV0s3eW5scjlOMWZvZUNjRXRzTTVJVkVyTjVMN21sNnpaU3BKZXhQZThnRnl1TDJIc1J6TVJ0Tm5GZmR6dW15V0JJY3psd3I5V1ZMdVl5ZEt5bkdadWtCckpDNWZ3TU90eUhkdlBsd2lBN3ZfMU5PNkRuZjhNMTlwVlA1S0pEQ0dWbU9Ud09leDFYMHYzRE51UmlMcExhT2c1Ymo5aVB2am8?oc=5",
+      "titular": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores",
+      "resumen": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores.",
+      "medio": "La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckktN1ozVlhhMHRBaDdsUEJGN200OFdkRUxDNGN5UVRqWmRUU2gxMXZscktCSDJ2bjMxQV9wQkhIdTZzWkJHS3R1QXg4WGdfREVKYUQzdW9SdkQxenROTXJJTWlGZDVSY1JHZTJ3aERtY2VhZFNZUXQ5c3hZV1RHWlAxMGwzbW9qX2V6OXhOX3RKYVItZjg0dnkzbVk?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Guabirá derrotó 2-0 a ABB y queda a un paso de la Copa Sudamericana (según Montero Noticias)"
+      "alt": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores (según La Patria Bolivia)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "San Juan FC golea 3-0 a Mineros y asciende a la División Profesional",
-      "resumen": "San Juan FC golea 3-0 a Mineros y asciende a la División Profesional.",
-      "medio": "Abya Yala Tv",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkFhd295ZXJFenplcW9KdVFKOUZkRXdkcENXWVVvMGwwN2thRzQ2cEFTMDlPcWJCWmVLUHFIU2ZqaUVrejJzY1JsSGh4ZS0zMWZnbDF6M0lJdTBmZlZiSmNBVmdhSC1kR0hrQ3dVSVRJMy1yLUZtRlFyaENxWXBSVGdLMmJtTm1yTWVJM09QVWd1ODNzaEhz?oc=5",
-      "etiqueta": "Fútbol boliviano",
-      "alt": "San Juan FC golea 3-0 a Mineros y asciende a la División Profesional (según Abya Yala Tv)"
+      "titular": "El futuro de Villegas no está en la agenda del fútbol esta semana",
+      "resumen": "El futuro de Villegas no está en la agenda del fútbol esta semana.",
+      "medio": "Brújula Digital",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhJMnE5R0JBQVpTMlZNaFBHT0tOaDRnckRfclB5bm9MaHhjeHhWb0NScWpRTDE4UWlqSXhRb3l4bUhUR0RXdnlBdXNFd2stSnR4QkFPOG1zM2preDAxTlVXYlRsLXh6bzNsbTRIMWpZVHJWdlgyTkdwSFpITG56Zk90dkJ5bmxqVUs2VG9wOG5Cbl9WOHpyNHFEOWwxVVl2N0dYWXExU1NTai13cFQ1cnprNXhCN0lyT2pV?oc=5",
+      "etiqueta": "La Verde",
+      "alt": "El futuro de Villegas no está en la agenda del fútbol esta semana (según Brújula Digital)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Palmeiras, campeón de la Copa Libertadores, se deja por error a su máximo goleador Flaco Lopez en el hotel antes de volar en un chárter de lujo a la Copa Intercontinental",
-      "resumen": "Palmeiras, campeón de la Copa Libertadores, se deja por error a su máximo goleador Flaco Lopez en el hotel antes de volar en un chárter de lujo a la Copa Intercontinental.",
-      "medio": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMjhYQnExVTBDVnJBZXRwVmFhZ3VIbm5VQk9FbGI3QkMxd3g2WnM1S2pTVng4YXJpRlRGSTBhVHpfVEpYc2h1VFF2T19nRVpUbGdTMVlYSEhKR3VxeEw2STZQeG5CNlJxbW90ckRYVE5LUElPQjVyQk1FNmE0a25wWHBUejV5ODhvX1NvVTh5WEtLOGcteF92alFKSDBEdUhoUmVWLQ?oc=5",
+      "titular": "El “Turco” Mohamed examina a Palmeiras",
+      "resumen": "El extrenador del Celta, ahora en el Toluca, se mide al campeón de la Libertadores en cuartos de final de la Copa Intercontinental. El PSG espera en la final.",
+      "medio": "AS",
+      "url": "https://as.com/futbol/internacional/el-turco-mohamed-examina-a-palmeiras-f202612-n/",
       "etiqueta": "Copas",
-      "alt": "Palmeiras, campeón de la Copa Libertadores, se deja por error a su máximo goleador Flaco Lopez en el hotel antes de volar en un chárter de lujo a la Copa Intercontinental (según Yahoo)"
+      "alt": "El “Turco” Mohamed examina a Palmeiras (según AS)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nmartes 8 de diciembre de 2026\n\n1️⃣ Independiente pierde en casa y Guabirá festeja su clasificación a la Sudamericana\n2️⃣ Pontons revela los planes de San Juan para su debut en la División Profesional\n3️⃣ San Juan FC. la ‘Naranja mecánica’ del norte cruceño\n4️⃣ Guabirá derrotó 2-0 a ABB y queda a un paso de la Copa Sudamericana\n5️⃣ San Juan FC golea 3-0 a Mineros y asciende a la División Profesional\n6️⃣ Palmeiras, campeón de la Copa Libertadores, se deja por error a su máximo goleador Flaco Lopez en el hotel antes de volar en un chárter de lujo a la Copa Intercontinental\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Bolívar",
-  "zip": "ghatu-deportes-carrusel-2026-12-08.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 9 de diciembre de 2026\n\n1️⃣ Última fecha de infarto: así se definirán el campeón y el descenso indirecto\n2️⃣ Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años\n3️⃣ Mineros se prepara para jugar por el ascenso a la División Profesional\n4️⃣ Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores\n5️⃣ El futuro de Villegas no está en la agenda del fútbol esta semana\n6️⃣ El “Turco” Mohamed examina a Palmeiras\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-09.zip"
 }
