@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-09",
-  "fechaTexto": "miércoles 9 de diciembre de 2026",
-  "generado": "2026-12-09T13:14:46Z",
+  "fecha": "2026-12-10",
+  "fechaTexto": "jueves 10 de diciembre de 2026",
+  "generado": "2026-12-10T13:24:42Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, miércoles 9 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, jueves 10 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto",
-      "resumen": "La División Profesional bajará el telón este fin de semana con dos definiciones pendientes: Bolívar y Always Ready lucharán por el título, mientras que Real Tomayapo y ABB buscarán evitar.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/ultima-fecha-infarto-asi-definiran-campeon-descenso-indirecto_1796736638",
+      "titular": "Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo",
+      "resumen": "Con el cuadro de los premiados definido en el Campeonato de la División Profesional, a falta de una fecha para el cierre de la competencia oficial, Guabirá volverá a jugar la Copa.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/10/guabira-repite-participacion-en-sudamericana-oriente-nacional-y-aurora-regresan-a-este-torneo/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto (según El Deber)"
+      "alt": "Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo (según El Diario)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años",
-      "resumen": "La victoria de Real Potosí por 0-2 ante Blooming terminó con las posibilidades del equipo refinero de pelear por un cupo a la Copa Libertadores como Bolivia 4.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/oriente-queda-libertadores-volvera-sudamericana-despues-cuatro-anos_1796734655",
+      "titular": "Bolívar viaja en vuelo chárter para su partido frente a San Antonio",
+      "resumen": "El club Bolívar se trasladará y retornará en vuelo chárter hacia Cochabamba para disputar la última fecha del campeonato de la División Profesional del fútbol boliviano, frente a San.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/10/bolivar-viaja-en-vuelo-charter-para-su-partido-frente-a-san-antonio/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años (según El Deber)"
+      "alt": "Bolívar viaja en vuelo chárter para su partido frente a San Antonio (según El Diario)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Mineros se prepara para jugar por el ascenso a la División Profesional",
-      "resumen": "Mineros se prepara para jugar por el ascenso a la División Profesional.",
-      "medio": "El Potosí",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejBpMjdKU2kyY3U1dEd1VFNjWndOeXNESFRsa21UZ1dBTmRNbUNwdDNTcWo1N0ZxVnVxelhnMzAwaXJaWGd0ckFCb3NraFVJYld0SUMxSFdUTWwzd3RmYktJc094MzkyeHdlZzFCejdVWmNGcmRSWFpIMEdtYUdpeEVVcEdXQWFleGJEalI5V2FrQThMS3NNaUN4VEU5NWtGM2xqMjJ1NVVQZzZfUDR1alRlRQ?oc=5",
+      "titular": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional",
+      "resumen": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional.",
+      "medio": "FotMob",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzFZQWd0ZG82aDItYlhVU3o5LVZ1UFVtbnM1eXlodFNUM3lKamNmb0hCUVpqNTVpWnQtZktnZVBpNGt1bFpzN1N3M0lfN3Qxa3RjZGNFUTBlZ18tVlYyQXhqMlhYNWNUbjBpUms4SHY0eGFZa1M5N2hTZFVlZm9CY0s5LS1ucE11ZUYxNDNpQjRRa3RVLW1jZkJjZDcxT29Fbmc?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Mineros se prepara para jugar por el ascenso a la División Profesional (según El Potosí)"
+      "alt": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional (según FotMob)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores",
-      "resumen": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores.",
-      "medio": "La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckktN1ozVlhhMHRBaDdsUEJGN200OFdkRUxDNGN5UVRqWmRUU2gxMXZscktCSDJ2bjMxQV9wQkhIdTZzWkJHS3R1QXg4WGdfREVKYUQzdW9SdkQxenROTXJJTWlGZDVSY1JHZTJ3aERtY2VhZFNZUXQ5c3hZV1RHWlAxMGwzbW9qX2V6OXhOX3RKYVItZjg0dnkzbVk?oc=5",
+      "titular": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores",
+      "resumen": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores.",
+      "medio": "Ecuagol",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZkVPNzJlVHJUZUJoUG05SXB2UDNjeXNVaU5feElablFYRXRyeUxYRWE5elVrSjBQT1ZTb3F0aGhWQnYxeVQ1MThIRjVzTjN3U1RjRlgzZGJkRHNTcDdDazRWc2NHZ2ZLU3ozTFhSQnc4dTJGdXB2Q1ZBNEo4Vl9US3YxSWRWVFNEdThTVGhUV3lobVJ6S2VrVVZMWVo5cmFrekNPenRXZF90LVR5elo4WEZqRTN6aVl4?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores (según La Patria Bolivia)"
+      "alt": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores (según Ecuagol)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "El futuro de Villegas no está en la agenda del fútbol esta semana",
-      "resumen": "El futuro de Villegas no está en la agenda del fútbol esta semana.",
-      "medio": "Brújula Digital",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhJMnE5R0JBQVpTMlZNaFBHT0tOaDRnckRfclB5bm9MaHhjeHhWb0NScWpRTDE4UWlqSXhRb3l4bUhUR0RXdnlBdXNFd2stSnR4QkFPOG1zM2preDAxTlVXYlRsLXh6bzNsbTRIMWpZVHJWdlgyTkdwSFpITG56Zk90dkJ5bmxqVUs2VG9wOG5Cbl9WOHpyNHFEOWwxVVl2N0dYWXExU1NTai13cFQ1cnprNXhCN0lyT2pV?oc=5",
+      "titular": "Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales",
+      "resumen": "Los miembros del Comité Ejecutivo de la Federación Boliviana de Fútbol (FBF) suspendieron sin fecha la reunión que debían llevar adelante, en estos días, para tratar la continuidad.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/10/sigue-en-suspenso-la-continuidad-de-oscar-villegas-al-frente-de-las-selecciones-nacionales/",
       "etiqueta": "La Verde",
-      "alt": "El futuro de Villegas no está en la agenda del fútbol esta semana (según Brújula Digital)"
+      "alt": "Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales (según El Diario)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "El “Turco” Mohamed examina a Palmeiras",
-      "resumen": "El extrenador del Celta, ahora en el Toluca, se mide al campeón de la Libertadores en cuartos de final de la Copa Intercontinental. El PSG espera en la final.",
-      "medio": "AS",
-      "url": "https://as.com/futbol/internacional/el-turco-mohamed-examina-a-palmeiras-f202612-n/",
+      "titular": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
+      "resumen": "El entrenador acordó con Juan Román Riquelme sumar un lateral izquierdo, un defensor central y un extremo por derecha, con la mirada puesta en profundizar la rotación del equipo campeón.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
       "etiqueta": "Copas",
-      "alt": "El “Turco” Mohamed examina a Palmeiras (según AS)"
+      "alt": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027 (según Infobae)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 9 de diciembre de 2026\n\n1️⃣ Última fecha de infarto: así se definirán el campeón y el descenso indirecto\n2️⃣ Oriente se queda sin Libertadores y volverá a la Sudamericana después de cuatro años\n3️⃣ Mineros se prepara para jugar por el ascenso a la División Profesional\n4️⃣ Always Ready, Bolívar, The Strongest y Real Potosí a Libertadores\n5️⃣ El futuro de Villegas no está en la agenda del fútbol esta semana\n6️⃣ El “Turco” Mohamed examina a Palmeiras\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar #Blooming",
-  "zip": "ghatu-deportes-carrusel-2026-12-09.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\njueves 10 de diciembre de 2026\n\n1️⃣ Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo\n2️⃣ Bolívar viaja en vuelo chárter para su partido frente a San Antonio\n3️⃣ Tarjetas rojas - Estadísticas de Guaraní para Division Profesional\n4️⃣ Real Potosí de Stiven Plaza regresa a la Copa Libertadores\n5️⃣ Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales\n6️⃣ Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #Bolívar #BocaJuniors #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2026-12-10.zip"
 }
