@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-10",
-  "fechaTexto": "jueves 10 de diciembre de 2026",
-  "generado": "2026-12-10T13:24:42Z",
+  "fecha": "2026-12-11",
+  "fechaTexto": "viernes 11 de diciembre de 2026",
+  "generado": "2026-12-11T13:11:37Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, jueves 10 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, viernes 11 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo",
-      "resumen": "Con el cuadro de los premiados definido en el Campeonato de la División Profesional, a falta de una fecha para el cierre de la competencia oficial, Guabirá volverá a jugar la Copa.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/10/guabira-repite-participacion-en-sudamericana-oriente-nacional-y-aurora-regresan-a-este-torneo/",
+      "titular": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26",
+      "resumen": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26.",
+      "medio": "BeSoccer Livescore",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXg0eEQ0YkZ5N3dpVDJVVnMzNmh0Q3o3cjlJZF94TUt0elJGcXdsLXlTYzk0bWFIUkRvLThKd2I4LW9wMHM4UDE3REVzN1U1N1ZlclVMTDVMaE9vX1l3UFR0UWppbGlyNlZvX1lwTWpfNUxoV1prYnNvSlMwOVRtMG5UNzNVUm11NTl2eDVR?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo (según El Diario)"
+      "alt": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26 (según BeSoccer Livescore)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Bolívar viaja en vuelo chárter para su partido frente a San Antonio",
-      "resumen": "El club Bolívar se trasladará y retornará en vuelo chárter hacia Cochabamba para disputar la última fecha del campeonato de la División Profesional del fútbol boliviano, frente a San.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/10/bolivar-viaja-en-vuelo-charter-para-su-partido-frente-a-san-antonio/",
+      "titular": "Bolívar y Always definen al campeón boliviano: ¿qué necesitan?",
+      "resumen": "Los dos equipos llegan con 67 puntos a la última fecha. Bolívar depende de sí mismo, mientras que Always Ready necesita ganar y esperar un resultado favorable en Cochabamba.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/bolivar-y-always-ready-definen-al-campeon-boliviano-que-necesitan-para-lograrlo-20261210114201",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Bolívar viaja en vuelo chárter para su partido frente a San Antonio (según El Diario)"
+      "alt": "Bolívar y Always definen al campeón boliviano: ¿qué necesitan? (según Red Uno)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional",
-      "resumen": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional.",
-      "medio": "FotMob",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzFZQWd0ZG82aDItYlhVU3o5LVZ1UFVtbnM1eXlodFNUM3lKamNmb0hCUVpqNTVpWnQtZktnZVBpNGt1bFpzN1N3M0lfN3Qxa3RjZGNFUTBlZ18tVlYyQXhqMlhYNWNUbjBpUms4SHY0eGFZa1M5N2hTZFVlZm9CY0s5LS1ucE11ZUYxNDNpQjRRa3RVLW1jZkJjZDcxT29Fbmc?oc=5",
+      "titular": "Calleja, un histórico del fútbol cruceño, vuelve a la Primera A",
+      "resumen": "El equipo de la Academia Tahuichi Aguilera logró el ascenso tras consagrarse campeón de la Primera B. Con un plantel integrado principalmente por jóvenes Sub-17, se prepara para competir.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/calleja-un-historico-del-futbol-cruceno-vuelve-a-la-primera-a-como-campeon-20261210102008",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Tarjetas rojas - Estadísticas de Guaraní para Division Profesional (según FotMob)"
+      "alt": "Calleja, un histórico del fútbol cruceño, vuelve a la Primera A (según Red Uno)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores",
-      "resumen": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores.",
-      "medio": "Ecuagol",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZkVPNzJlVHJUZUJoUG05SXB2UDNjeXNVaU5feElablFYRXRyeUxYRWE5elVrSjBQT1ZTb3F0aGhWQnYxeVQ1MThIRjVzTjN3U1RjRlgzZGJkRHNTcDdDazRWc2NHZ2ZLU3ozTFhSQnc4dTJGdXB2Q1ZBNEo4Vl9US3YxSWRWVFNEdThTVGhUV3lobVJ6S2VrVVZMWVo5cmFrekNPenRXZF90LVR5elo4WEZqRTN6aVl4?oc=5",
+      "titular": "La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo",
+      "resumen": "El Congreso Extraordinario de la FBF dejó importantes determinaciones de cara a 2027, entre ellas la construcción de nuevas torres federativas, la entrega de vehículos a los clubes.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/fbf-aprueba-nuevos-proyectos-busca-solucionar-problemas-transporte-aereo_1796946743",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Real Potosí de Stiven Plaza regresa a la Copa Libertadores (según Ecuagol)"
+      "alt": "La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo (según El Deber)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales",
-      "resumen": "Los miembros del Comité Ejecutivo de la Federación Boliviana de Fútbol (FBF) suspendieron sin fecha la reunión que debían llevar adelante, en estos días, para tratar la continuidad.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/10/sigue-en-suspenso-la-continuidad-de-oscar-villegas-al-frente-de-las-selecciones-nacionales/",
+      "titular": "Bolivia, con balón propio",
+      "resumen": "Bolivia, con balón propio.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vZ3hpQjM4VWdTZG9RRVh6TmltUkt3THJYd0Z2dGZDUDFZeDNqaDg2bVlYbWxtSUowV0xEazdfYWVrM3BRa1YzRVlEeE9VX1psV0pwb285Y2E3aHZOaW5xUGJSYlNDd0g1WXExSm96TjRrOGNEYlE?oc=5",
       "etiqueta": "La Verde",
-      "alt": "Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales (según El Diario)"
+      "alt": "Bolivia, con balón propio (según El Potosí)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
-      "resumen": "El entrenador acordó con Juan Román Riquelme sumar un lateral izquierdo, un defensor central y un extremo por derecha, con la mirada puesta en profundizar la rotación del equipo campeón.",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
+      "titular": "A 24 años de San Lorenzo campeón de la Copa Sudamericana",
+      "resumen": "A 24 años de San Lorenzo campeón de la Copa Sudamericana.",
+      "medio": "Mundo Azulgrana",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmRRTzFKR0xiZnFpZzV6d2hOb2VHWjFubjBqNy1rQ1hZSE9oblZCRW1VOFJiS05OOXZFNXlTczZJMzdHdDVwQjFqU2E2czE2Uktiay1lVkd6c3NWMjNLUF92R05wOExIempWR0s5VTQxTmM4VmpNUEZ5RkY4SzY5dWEtdmx0Ump5YkozYVVUbTAyUENQblNIVm1nQQ?oc=5",
       "etiqueta": "Copas",
-      "alt": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027 (según Infobae)"
+      "alt": "A 24 años de San Lorenzo campeón de la Copa Sudamericana (según Mundo Azulgrana)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\njueves 10 de diciembre de 2026\n\n1️⃣ Guabirá repite participación en Sudamericana; Oriente, Nacional y Aurora regresan a este torneo\n2️⃣ Bolívar viaja en vuelo chárter para su partido frente a San Antonio\n3️⃣ Tarjetas rojas - Estadísticas de Guaraní para Division Profesional\n4️⃣ Real Potosí de Stiven Plaza regresa a la Copa Libertadores\n5️⃣ Sigue en suspenso la continuidad de Oscar Villegas al frente de las selecciones nacionales\n6️⃣ Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #Bolívar #BocaJuniors #SanAntonio",
-  "zip": "ghatu-deportes-carrusel-2026-12-10.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nviernes 11 de diciembre de 2026\n\n1️⃣ Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26\n2️⃣ Bolívar y Always definen al campeón boliviano: ¿qué necesitan?\n3️⃣ Calleja, un histórico del fútbol cruceño, vuelve a la Primera A\n4️⃣ La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo\n5️⃣ Bolivia, con balón propio\n6️⃣ A 24 años de San Lorenzo campeón de la Copa Sudamericana\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-11.zip"
 }
