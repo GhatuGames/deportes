@@ -1,69 +1,69 @@
 {
-  "fecha": "2026-12-11",
-  "fechaTexto": "viernes 11 de diciembre de 2026",
-  "generado": "2026-12-11T13:11:37Z",
+  "fecha": "2026-12-12",
+  "fechaTexto": "sábado 12 de diciembre de 2026",
+  "generado": "2026-12-12T12:53:56Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, viernes 11 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 12 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26",
-      "resumen": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26.",
-      "medio": "BeSoccer Livescore",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXg0eEQ0YkZ5N3dpVDJVVnMzNmh0Q3o3cjlJZF94TUt0elJGcXdsLXlTYzk0bWFIUkRvLThKd2I4LW9wMHM4UDE3REVzN1U1N1ZlclVMTDVMaE9vX1l3UFR0UWppbGlyNlZvX1lwTWpfNUxoV1prYnNvSlMwOVRtMG5UNzNVUm11NTl2eDVR?oc=5",
+      "titular": "Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027",
+      "resumen": "Sin perder tiempo y con la mente puesta en la Copa Libertadores, la directiva del Club Always Ready puso en marcha la conformación de su equipo modelo 2027. El presidente de la institución.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/bruno-savio-alex-caceres-always-ready-comienza-armar-plantel-2027/202612111514131000357.html",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26 (según BeSoccer Livescore)"
+      "alt": "Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027 (según Opinión)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Bolívar y Always definen al campeón boliviano: ¿qué necesitan?",
-      "resumen": "Los dos equipos llegan con 67 puntos a la última fecha. Bolívar depende de sí mismo, mientras que Always Ready necesita ganar y esperar un resultado favorable en Cochabamba.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/bolivar-y-always-ready-definen-al-campeon-boliviano-que-necesitan-para-lograrlo-20261210114201",
+      "titular": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz",
+      "resumen": "El equipo azucarero aseguró su clasificación a la Copa Sudamericana 2027, aunque el presidente Rafael Paz considera que el objetivo quedó corto en relación con la inversión realizada.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/guabira-agarro-premio-consuelo-cierra-ano-tigre-paz_1796994548",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Bolívar y Always definen al campeón boliviano: ¿qué necesitan? (según Red Uno)"
+      "alt": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Calleja, un histórico del fútbol cruceño, vuelve a la Primera A",
-      "resumen": "El equipo de la Academia Tahuichi Aguilera logró el ascenso tras consagrarse campeón de la Primera B. Con un plantel integrado principalmente por jóvenes Sub-17, se prepara para competir.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/calleja-un-historico-del-futbol-cruceno-vuelve-a-la-primera-a-como-campeon-20261210102008",
+      "titular": "Bolívar cierra filas y desmiente festejos anticipados al partido",
+      "resumen": "A falta de una jornada para el cierre del certamen de la División Profesional, Bolívar lidera la tabla con 67 unidades e iguala en puntaje con Always Ready, pero con ventaja deportiva.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/11/bolivar-cierra-filas-y-desmiente-festejos-anticipados-al-partido/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Calleja, un histórico del fútbol cruceño, vuelve a la Primera A (según Red Uno)"
+      "alt": "Bolívar cierra filas y desmiente festejos anticipados al partido (según El Diario)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo",
-      "resumen": "El Congreso Extraordinario de la FBF dejó importantes determinaciones de cara a 2027, entre ellas la construcción de nuevas torres federativas, la entrega de vehículos a los clubes.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/fbf-aprueba-nuevos-proyectos-busca-solucionar-problemas-transporte-aereo_1796946743",
+      "titular": "ABB y Tomayapo luchan por la categoría",
+      "resumen": "La temporada 2026 de la División Profesional del fútbol boliviano entra en su recta final con el suspenso al máximo en la zona baja de la tabla. Con el descenso directo ya sentenciado.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/11/abb-y-tomayapo-luchan-por-la-categoria/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo (según El Deber)"
+      "alt": "ABB y Tomayapo luchan por la categoría (según El Diario)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Bolivia, con balón propio",
-      "resumen": "Bolivia, con balón propio.",
-      "medio": "El Potosí",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vZ3hpQjM4VWdTZG9RRVh6TmltUkt3THJYd0Z2dGZDUDFZeDNqaDg2bVlYbWxtSUowV0xEazdfYWVrM3BRa1YzRVlEeE9VX1psV0pwb285Y2E3aHZOaW5xUGJSYlNDd0g1WXExSm96TjRrOGNEYlE?oc=5",
+      "titular": "Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027",
+      "resumen": "El joven mediocampista nacional Erick Veizaga recibió el llamado oficial para integrarse al próximo microciclo de trabajo de la Selección Boliviana Sub-20, concentración que arrancará.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/erick-veizaga-convocado-microciclo-seleccion-boliviana-sub-20-rumbo-sudamericano-2027/202612111425301000346.html",
       "etiqueta": "La Verde",
-      "alt": "Bolivia, con balón propio (según El Potosí)"
+      "alt": "Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027 (según Opinión)"
     },
     {
       "n": 7,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nviernes 11 de diciembre de 2026\n\n1️⃣ Independiente Petrolero vs The Strongest compositions - División Profesional 2025/26\n2️⃣ Bolívar y Always definen al campeón boliviano: ¿qué necesitan?\n3️⃣ Calleja, un histórico del fútbol cruceño, vuelve a la Primera A\n4️⃣ La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo\n5️⃣ Bolivia, con balón propio\n6️⃣ A 24 años de San Lorenzo campeón de la Copa Sudamericana\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar",
-  "zip": "ghatu-deportes-carrusel-2026-12-11.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 12 de diciembre de 2026\n\n1️⃣ Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027\n2️⃣ Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz\n3️⃣ Bolívar cierra filas y desmiente festejos anticipados al partido\n4️⃣ ABB y Tomayapo luchan por la categoría\n5️⃣ Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027\n6️⃣ A 24 años de San Lorenzo campeón de la Copa Sudamericana\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-12.zip"
 }

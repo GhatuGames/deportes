@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-12",
+  "fechaTexto": "sábado 12 de diciembre de 2026",
+  "generado": "2026-12-12T12:53:56Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 12 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027",
+      "resumen": "Sin perder tiempo y con la mente puesta en la Copa Libertadores, la directiva del Club Always Ready puso en marcha la conformación de su equipo modelo 2027. El presidente de la institución.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/bruno-savio-alex-caceres-always-ready-comienza-armar-plantel-2027/202612111514131000357.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027 (según Opinión)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz",
+      "resumen": "El equipo azucarero aseguró su clasificación a la Copa Sudamericana 2027, aunque el presidente Rafael Paz considera que el objetivo quedó corto en relación con la inversión realizada.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/guabira-agarro-premio-consuelo-cierra-ano-tigre-paz_1796994548",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Bolívar cierra filas y desmiente festejos anticipados al partido",
+      "resumen": "A falta de una jornada para el cierre del certamen de la División Profesional, Bolívar lidera la tabla con 67 unidades e iguala en puntaje con Always Ready, pero con ventaja deportiva.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/11/bolivar-cierra-filas-y-desmiente-festejos-anticipados-al-partido/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Bolívar cierra filas y desmiente festejos anticipados al partido (según El Diario)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "ABB y Tomayapo luchan por la categoría",
+      "resumen": "La temporada 2026 de la División Profesional del fútbol boliviano entra en su recta final con el suspenso al máximo en la zona baja de la tabla. Con el descenso directo ya sentenciado.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/11/abb-y-tomayapo-luchan-por-la-categoria/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "ABB y Tomayapo luchan por la categoría (según El Diario)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027",
+      "resumen": "El joven mediocampista nacional Erick Veizaga recibió el llamado oficial para integrarse al próximo microciclo de trabajo de la Selección Boliviana Sub-20, concentración que arrancará.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/erick-veizaga-convocado-microciclo-seleccion-boliviana-sub-20-rumbo-sudamericano-2027/202612111425301000346.html",
+      "etiqueta": "La Verde",
+      "alt": "Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027 (según Opinión)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "A 24 años de San Lorenzo campeón de la Copa Sudamericana",
+      "resumen": "A 24 años de San Lorenzo campeón de la Copa Sudamericana.",
+      "medio": "Mundo Azulgrana",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmRRTzFKR0xiZnFpZzV6d2hOb2VHWjFubjBqNy1rQ1hZSE9oblZCRW1VOFJiS05OOXZFNXlTczZJMzdHdDVwQjFqU2E2czE2Uktiay1lVkd6c3NWMjNLUF92R05wOExIempWR0s5VTQxTmM4VmpNUEZ5RkY4SzY5dWEtdmx0Ump5YkozYVVUbTAyUENQblNIVm1nQQ?oc=5",
+      "etiqueta": "Copas",
+      "alt": "A 24 años de San Lorenzo campeón de la Copa Sudamericana (según Mundo Azulgrana)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 12 de diciembre de 2026\n\n1️⃣ Con Bruno Sávio y Álex Cáceres, Always Ready comienza a armar su plantel 2027\n2️⃣ Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz\n3️⃣ Bolívar cierra filas y desmiente festejos anticipados al partido\n4️⃣ ABB y Tomayapo luchan por la categoría\n5️⃣ Erick Veizaga, convocado al microciclo de la Selección Boliviana Sub-20 rumbo al Sudamericano 2027\n6️⃣ A 24 años de San Lorenzo campeón de la Copa Sudamericana\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-12.zip"
+}
