@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-13",
+  "fechaTexto": "domingo 13 de diciembre de 2026",
+  "generado": "2026-12-13T12:57:00Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, domingo 13 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Aurora cierra la temporada con triunfo",
+      "resumen": "Aurora cerró su participación en la temporada 2026 de la División Profesional con una victoria por 2-1 sobre Blooming ayer en Cochabamba, resultado con el que ratificó su clasificación.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/12/aurora-cierra-la-temporada-con-triunfo/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Aurora cierra la temporada con triunfo (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Estos son los equipos que jugarán el indirecto en el fútbol boliviano",
+      "resumen": "El descenso indirecto del fútbol boliviano ya tiene protagonistas. La serie se disputará en dos encuentros y definirá quién jugará en la División Profesional la próxima temporada.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/estos-son-los-equipos-que-jugaran-el-indirecto-en-el-futbol-boliviano-cuando-donde-y-a-que-hora-20261213071143",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Estos son los equipos que jugarán el indirecto en el fútbol boliviano (según Red Uno)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming",
+      "resumen": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming.",
+      "medio": "Los Tiempos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1dvWl9jakZuRmVXZVBhNWN3NWt2YkwzQmNXd3VpQV83OUNZbi1jMkV4TXREdmlyVWlrdVZUSmNoMzJqc1FFV1g4WmEwaGdQVXZlc1Z2QTh0M2tUTURYLXV2TGtZUEROa2Q4cEluWG80OHFsZ2g2TDdUeE9Tb1RtNUtNeGE2NmY5YXJ0MkhKYTN1VDE3VG1MeWNxdGY5azN5aERYUQ?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming (según Los Tiempos)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán",
+      "resumen": "El club paceño denunció un supuesto gol en posición adelantada en la victoria de Real Tomayapo por 2-1 ante FC Universitario y exigió la salida de José Jordán, encargado de la Comisión.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/abb-pone-duda-participacion-indirecto-pide-destitucion-jose-jordan_1797120470",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Paz anuncia la transmisión de los partidos que definirán al campeón",
+      "resumen": "El presidente Rodrigo Paz anunció que los encuentros entre Bolívar y San Antonio de Bulo Bulo, y Real Potosí frente a Always Ready, serán transmitidos de manera gratuita.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/paz-anuncia-la-transmision-gratuita-de-la-definicion-del-campeonato-nacional-20261212190306",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Paz anuncia la transmisión de los partidos que definirán al campeón (según Red Uno)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores",
+      "resumen": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores.",
+      "medio": "TUDN",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZXzkwblRudVdlQzkzZjlvWlZBZlZ5dFdoTHFrOXVhZ3dKWGNway1DT3lzNXZ2VXY5aWdsQmF2UkhTcW5FY3VoZg?oc=5",
+      "etiqueta": "Copas",
+      "alt": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores (según TUDN)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\ndomingo 13 de diciembre de 2026\n\n1️⃣ Aurora cierra la temporada con triunfo\n2️⃣ Estos son los equipos que jugarán el indirecto en el fútbol boliviano\n3️⃣ Aurora clasifica a la Copa Sudamericana tras vencer a Blooming\n4️⃣ ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán\n5️⃣ Paz anuncia la transmisión de los partidos que definirán al campeón\n6️⃣ ¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #Bolívar #Blooming #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2026-12-13.zip"
+}
