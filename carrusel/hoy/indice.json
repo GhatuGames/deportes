@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-13",
-  "fechaTexto": "domingo 13 de diciembre de 2026",
-  "generado": "2026-12-13T12:57:00Z",
+  "fecha": "2026-12-14",
+  "fechaTexto": "lunes 14 de diciembre de 2026",
+  "generado": "2026-12-14T13:34:28Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, domingo 13 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, lunes 14 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Aurora cierra la temporada con triunfo",
-      "resumen": "Aurora cerró su participación en la temporada 2026 de la División Profesional con una victoria por 2-1 sobre Blooming ayer en Cochabamba, resultado con el que ratificó su clasificación.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/12/aurora-cierra-la-temporada-con-triunfo/",
+      "titular": "La localía en las apuestas de la División Profesional de Bolivia",
+      "resumen": "La localía en las apuestas de la División Profesional de Bolivia.",
+      "medio": "El Periodista",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXdHVmI1TnNKWnB6Wjk1MXl4ZmRlRVFYYmdjVlBKTG1DUVRaSm8wM3dSZ1g1a2gwcF9ET3Z0TVB4dGt6N05vWFV3SXlJdE5WZWJReXdnWEVBTDJibUtKRWFJU2otM3oxQmVsU0lMaDFvUEV2cldqWUhKVTl3dUV3YzIzVWNZb044Z0FIMzN4dGZfY01kUEpUS1k1RHdKVEhwQkxV?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Aurora cierra la temporada con triunfo (según El Diario)"
+      "alt": "La localía en las apuestas de la División Profesional de Bolivia (según El Periodista)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Estos son los equipos que jugarán el indirecto en el fútbol boliviano",
-      "resumen": "El descenso indirecto del fútbol boliviano ya tiene protagonistas. La serie se disputará en dos encuentros y definirá quién jugará en la División Profesional la próxima temporada.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/estos-son-los-equipos-que-jugaran-el-indirecto-en-el-futbol-boliviano-cuando-donde-y-a-que-hora-20261213071143",
+      "titular": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional",
+      "resumen": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional.",
+      "medio": "FotMob",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUVzVXNzZ0xSZ0JBMTk4ajVka2JPV1kyV2otQ1NXTHltdXAyLWw3a0RrYnpNOUNMQmtVNmJzRVl1X2NpUWZ5NmhKUU14ang0Ul9UWUdKZDFmX1FmblpZdGxveUJwOXU5cTFBLUg5T0JtVGRsS1BweW5TcUd1ODAwVGFYdVJVSmFfSTEyU0hKc2l1YlJITzhDc0lPUFM5TDl6azVVQXQ1T1RUUTR3Z3g4aEgzSzdGZw?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Estos son los equipos que jugarán el indirecto en el fútbol boliviano (según Red Uno)"
+      "alt": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional (según FotMob)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming",
-      "resumen": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming.",
-      "medio": "Los Tiempos",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1dvWl9jakZuRmVXZVBhNWN3NWt2YkwzQmNXd3VpQV83OUNZbi1jMkV4TXREdmlyVWlrdVZUSmNoMzJqc1FFV1g4WmEwaGdQVXZlc1Z2QTh0M2tUTURYLXV2TGtZUEROa2Q4cEluWG80OHFsZ2g2TDdUeE9Tb1RtNUtNeGE2NmY5YXJ0MkhKYTN1VDE3VG1MeWNxdGY5azN5aERYUQ?oc=5",
+      "titular": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias",
+      "resumen": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias.",
+      "medio": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Rd2pIT25jRm9ndzVNVTFva2tpbXB3UEJHY2QxZGtkbG0yVWRWcUVScnJtRXVINUttem5R?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Aurora clasifica a la Copa Sudamericana tras vencer a Blooming (según Los Tiempos)"
+      "alt": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias (según Howl.Link)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán",
-      "resumen": "El club paceño denunció un supuesto gol en posición adelantada en la victoria de Real Tomayapo por 2-1 ante FC Universitario y exigió la salida de José Jordán, encargado de la Comisión.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/abb-pone-duda-participacion-indirecto-pide-destitucion-jose-jordan_1797120470",
+      "titular": "Always Ready es bicampeón en Potosí",
+      "resumen": "Always Ready se consagró bicampeón del fútbol boliviano tras imponerse por 3-1 ante Real Potosí en la Villa Imperial, alcanzando las 70 unidades para superar a Bolívar (68), que cedió.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/14/always-ready-es-bicampeon-en-potosi/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán (según El Deber)"
+      "alt": "Always Ready es bicampeón en Potosí (según El Diario)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Paz anuncia la transmisión de los partidos que definirán al campeón",
-      "resumen": "El presidente Rodrigo Paz anunció que los encuentros entre Bolívar y San Antonio de Bulo Bulo, y Real Potosí frente a Always Ready, serán transmitidos de manera gratuita.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/paz-anuncia-la-transmision-gratuita-de-la-definicion-del-campeonato-nacional-20261212190306",
-      "etiqueta": "Fútbol boliviano",
-      "alt": "Paz anuncia la transmisión de los partidos que definirán al campeón (según Red Uno)"
+      "titular": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada",
+      "resumen": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada.",
+      "medio": "C5N",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmhOYVJWT2RJbUFYVkpFMVViczJUWTR2N0tVakhJWEVCdTROcnJzUFhkVklnMVdzeVZYbWVSZ29KZ2VrTGhTY2laMkM4bVI5LWZrMmJ6Q2tybEUzbzJJZ1VaSl9FYldLekoyR1BwalVheHkyNVJGN3JVRzk2bDdEd0dhdWw5TFNHcTMyRzA4MHc3cnR2Tld6YUp1SmRhYWYyTjBDem1CeFNielZINXJzWjJPV1Z0amN4SDVJNWZQazgwTk3SAcgBQVVfeXFMUGVuYlRNNVNqVmVGdnAxZGNWU3NSQURENWdZMVNFLXp2OExpdEpMWDNvV0VDZjdGMWk1UkJneVlqQURGajVmODFleUE0cHhQYmZjMC1nMWxSLXE4TmR0bFZnVVZ0VmExbkNwbWNWc3RlbVFrRW5yZEJpMVdIRF82cjJ2R0lmTXVHUFlUbDdkRmRDNmVvQkE0WnYwWHY0cVFEeHdlMHpHOTBFejRpOTROVmZSOWpPT2E5em1WZ0ZfTzRwSjF5SG43WDE?oc=5",
+      "etiqueta": "La Verde",
+      "alt": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada (según C5N)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores",
-      "resumen": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores.",
-      "medio": "TUDN",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZXzkwblRudVdlQzkzZjlvWlZBZlZ5dFdoTHFrOXVhZ3dKWGNway1DT3lzNXZ2VXY5aWdsQmF2UkhTcW5FY3VoZg?oc=5",
+      "titular": "Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027",
+      "resumen": "El Millonario buscará dar un salto de calidad de cara a la próxima ventana de transferencias.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/14/tras-ser-campeon-los-refuerzos-que-buscara-river-plate-para-afrontar-la-copa-libertadores-2027/",
       "etiqueta": "Copas",
-      "alt": "¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores (según TUDN)"
+      "alt": "Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027 (según Infobae)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\ndomingo 13 de diciembre de 2026\n\n1️⃣ Aurora cierra la temporada con triunfo\n2️⃣ Estos son los equipos que jugarán el indirecto en el fútbol boliviano\n3️⃣ Aurora clasifica a la Copa Sudamericana tras vencer a Blooming\n4️⃣ ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán\n5️⃣ Paz anuncia la transmisión de los partidos que definirán al campeón\n6️⃣ ¡Mamelodi elimina al Palmeiras! Los sudafricanos ganan en penales ante el campeón de la Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #Bolívar #Blooming #SanAntonio",
-  "zip": "ghatu-deportes-carrusel-2026-12-13.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nlunes 14 de diciembre de 2026\n\n1️⃣ La localía en las apuestas de la División Profesional de Bolivia\n2️⃣ Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional\n3️⃣ La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias\n4️⃣ Always Ready es bicampeón en Potosí\n5️⃣ Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada\n6️⃣ Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-14.zip"
 }

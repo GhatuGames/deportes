@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-14",
+  "fechaTexto": "lunes 14 de diciembre de 2026",
+  "generado": "2026-12-14T13:34:28Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, lunes 14 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "La localía en las apuestas de la División Profesional de Bolivia",
+      "resumen": "La localía en las apuestas de la División Profesional de Bolivia.",
+      "medio": "El Periodista",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXdHVmI1TnNKWnB6Wjk1MXl4ZmRlRVFYYmdjVlBKTG1DUVRaSm8wM3dSZ1g1a2gwcF9ET3Z0TVB4dGt6N05vWFV3SXlJdE5WZWJReXdnWEVBTDJibUtKRWFJU2otM3oxQmVsU0lMaDFvUEV2cldqWUhKVTl3dUV3YzIzVWNZb044Z0FIMzN4dGZfY01kUEpUS1k1RHdKVEhwQkxV?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "La localía en las apuestas de la División Profesional de Bolivia (según El Periodista)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional",
+      "resumen": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional.",
+      "medio": "FotMob",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUVzVXNzZ0xSZ0JBMTk4ajVka2JPV1kyV2otQ1NXTHltdXAyLWw3a0RrYnpNOUNMQmtVNmJzRVl1X2NpUWZ5NmhKUU14ang0Ul9UWUdKZDFmX1FmblpZdGxveUJwOXU5cTFBLUg5T0JtVGRsS1BweW5TcUd1ODAwVGFYdVJVSmFfSTEyU0hKc2l1YlJITzhDc0lPUFM5TDl6azVVQXQ1T1RUUTR3Z3g4aEgzSzdGZw?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional (según FotMob)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias",
+      "resumen": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias.",
+      "medio": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Rd2pIT25jRm9ndzVNVTFva2tpbXB3UEJHY2QxZGtkbG0yVWRWcUVScnJtRXVINUttem5R?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias (según Howl.Link)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Always Ready es bicampeón en Potosí",
+      "resumen": "Always Ready se consagró bicampeón del fútbol boliviano tras imponerse por 3-1 ante Real Potosí en la Villa Imperial, alcanzando las 70 unidades para superar a Bolívar (68), que cedió.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/14/always-ready-es-bicampeon-en-potosi/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Always Ready es bicampeón en Potosí (según El Diario)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada",
+      "resumen": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada.",
+      "medio": "C5N",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmhOYVJWT2RJbUFYVkpFMVViczJUWTR2N0tVakhJWEVCdTROcnJzUFhkVklnMVdzeVZYbWVSZ29KZ2VrTGhTY2laMkM4bVI5LWZrMmJ6Q2tybEUzbzJJZ1VaSl9FYldLekoyR1BwalVheHkyNVJGN3JVRzk2bDdEd0dhdWw5TFNHcTMyRzA4MHc3cnR2Tld6YUp1SmRhYWYyTjBDem1CeFNielZINXJzWjJPV1Z0amN4SDVJNWZQazgwTk3SAcgBQVVfeXFMUGVuYlRNNVNqVmVGdnAxZGNWU3NSQURENWdZMVNFLXp2OExpdEpMWDNvV0VDZjdGMWk1UkJneVlqQURGajVmODFleUE0cHhQYmZjMC1nMWxSLXE4TmR0bFZnVVZ0VmExbkNwbWNWc3RlbVFrRW5yZEJpMVdIRF82cjJ2R0lmTXVHUFlUbDdkRmRDNmVvQkE0WnYwWHY0cVFEeHdlMHpHOTBFejRpOTROVmZSOWpPT2E5em1WZ0ZfTzRwSjF5SG43WDE?oc=5",
+      "etiqueta": "La Verde",
+      "alt": "Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada (según C5N)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027",
+      "resumen": "El Millonario buscará dar un salto de calidad de cara a la próxima ventana de transferencias.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/14/tras-ser-campeon-los-refuerzos-que-buscara-river-plate-para-afrontar-la-copa-libertadores-2027/",
+      "etiqueta": "Copas",
+      "alt": "Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027 (según Infobae)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nlunes 14 de diciembre de 2026\n\n1️⃣ La localía en las apuestas de la División Profesional de Bolivia\n2️⃣ Tiros al arco por partido - Estadísticas de Olimpia para Division Profesional\n3️⃣ La FBF entregará 16 vehículos SUV a los clubes de la División Profesional - El Popular Noticias\n4️⃣ Always Ready es bicampeón en Potosí\n5️⃣ Escándalo en Bolivia: tras ser expulsado, un futbolista le dio un pisotón al árbitro y le pegó una trompada\n6️⃣ Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-14.zip"
+}
