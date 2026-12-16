@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-15",
-  "fechaTexto": "martes 15 de diciembre de 2026",
-  "generado": "2026-12-15T13:16:59Z",
+  "fecha": "2026-12-16",
+  "fechaTexto": "miércoles 16 de diciembre de 2026",
+  "generado": "2026-12-16T12:36:47Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, martes 15 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 16 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Conmebol coloca a Bolívar en el puesto 21 y a The Strongest en la ubicación 46",
-      "resumen": "La Confederación Sudamericana de Fútbol (CONMEBOL) publicó este lunes un adelanto del ranking actualizado de clubes: Bolívar figura en el vigésimo primer lugar (21) y es el único boliviano.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/15/conmebol-coloca-a-bolivar-en-el-puesto-21-y-a-the-strongest-en-la-ubicacion-46/",
+      "titular": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027",
+      "resumen": "El escenario deportivo será evaluado este miércoles para determinar si reúne las condiciones necesarias para albergar los partidos de San Juan en la División Profesional.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Conmebol coloca a Bolívar en el puesto 21 y a The Strongest en la ubicación 46 (según El Diario)"
+      "alt": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027 (según El Deber)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Mineros y ABB juegan el primer duelo del indirecto en la Villa Imperial",
-      "resumen": "Mineros de Potosí, representante de la División Aficionados, y ABB, de la División Profesional, jugarán este miércoles, a las 19:00, en el estadio Víctor Agustín Ugarte, el primero.",
-      "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/15/mineros-y-abb-juegan-el-primer-duelo-del-indirecto-en-la-villa-imperial/",
+      "titular": "Hugo Rojas fue el futbolista con más partidos disputados en la División Profesional",
+      "resumen": "El delantero lidera el registro con 40 encuentros oficiales, según los datos del estadista Víctor Quispe Perca. Detrás aparecen cuatro futbolistas con 39 partidos, todos pertenecientes.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/hugo-rojas-fue-futbolista-partidos-disputados-division-profesional_1797341686",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Mineros y ABB juegan el primer duelo del indirecto en la Villa Imperial (según El Diario)"
+      "alt": "Hugo Rojas fue el futbolista con más partidos disputados en la División Profesional (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Alain Baroja alzó un nuevo título con Always Ready y clasificó a la Copa Libertadores",
-      "resumen": "Alain Baroja alzó un nuevo título con Always Ready y clasificó a la Copa Libertadores.",
-      "medio": "Noticia al Dia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLVpfcUJVMVBsblcwQ1NFSXdaNnRsNnM5a3lyREs2VjdzTkhuVkREamd1aU1FZWF0eUl1TEhJMlJhSllEOE9pNmpES1NmSTY5ZkVlUFV2d01BY3ByQVlmU3JMZGk0alRWa1RUbW9DLURRLWRaM2lwS2xia3Q1Nno4OEdXX0VHZHNhbmRuYnA4bEVEVXkxTkRFamp3MXFPdnVnZU1yUjBBb0NmcVRiR1dNeWFjbW5LSXhyWjMtTEZwVU4?oc=5",
+      "titular": "Los pilares de Always Ready para conseguir el Bicampeonato",
+      "resumen": "El título de bicampeón obtenido por Always Ready tiene como base el desempeño que hicieron el arquero venezolano Alaín Baroja, junto a los argentinos Joel Amoroso (extremo) y Enrique.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/15/los-pilares-de-always-ready-para-conseguir-el-bicanpeonato/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Alain Baroja alzó un nuevo título con Always Ready y clasificó a la Copa Libertadores (según Noticia al Dia)"
+      "alt": "Los pilares de Always Ready para conseguir el Bicampeonato (según El Diario)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Oriente y Guabirá apuntan a la Sudamericana",
-      "resumen": "El club albiverde vuelve a la Copa apretado por deudas, pero recibirá un alivio económico y le urge tener un plantel más competitivo. El azucarero no logró superar la primera fase.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/oriente-guabira-apuntan-sudamericana_1797261550",
+      "titular": "Clasificación y resultados de la Liga Boliviana Apertura 2026-2027",
+      "resumen": "Clasificación y resultados de la Liga Boliviana Apertura 2026-2027.",
+      "medio": "ABC",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcFZ5NWhrZFRTVmF5dnVfRVpXQVVfOXBUT3ZsbnVtM1Y2SE5Gck80LXhnV3FuNmJiOE1pY01CaHQ5WkthOGF6OXRwdHBIVXNUVEVaSzQxQ1ZFVGs3MElLOHVwVGZtRnBjbnRNejFtT29YNl9oTmVrbEVVNENSNVZlS2JvR1duMXlNLTRPckRQeXRWdTMwRkRhWFdTUGItNXYwbGlIWXJqa2s5bDZnekZlOG03TWhPNFhIUjkw?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Oriente y Guabirá apuntan a la Sudamericana (según El Deber)"
+      "alt": "Clasificación y resultados de la Liga Boliviana Apertura 2026-2027 (según ABC)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Godoy y una frase con destinatarios tras la consagración: \"Hoy ganó el fútbol\"",
-      "resumen": "Tras vencer 3-1 a Real Potosí y conquistar el título con Always Ready, el entrenador destacó el esfuerzo de su plantel y dejó una frase que no pasó desapercibida, en medio.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/godoy-frase-destinatarios-consagracion-hoy-gano-futbol_1797255285",
+      "titular": "“De vuelta a casa”: el sorpresivo nuevo equipo de Martín Cauteruccio para la temporada 2027",
+      "resumen": "El recordado goleador de Sporting Cristal cerró su ciclo con Bolívar de La Paz, tras quedar subcampeón en Bolivia, y cerró su retorno a un exequipo.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-internacional/martin-cauteruccio-sporting-cristal-exgoleador-celeste-regresa-a-quilmes-de-argentina-para-la-temporada-2027-tras-cerrar-su-ciclo-en-bolivar-de-la-paz-noticia/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Godoy y una frase con destinatarios tras la consagración: \"Hoy ganó el fútbol\" (según El Deber)"
+      "alt": "“De vuelta a casa”: el sorpresivo nuevo equipo de Martín Cauteruccio para la temporada 2027 (según Depor)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces",
-      "resumen": "Tras el título de Alianza Lima y el subcampeonato de Universitario, los bombos de la Copa Libertadores 2027 van quedando listos. ¿Cuándo se conocerá los cruces en la fase de grupos?",
-      "medio": "Depor",
-      "url": "https://depor.com/futbol-peruano/copa-libertadores/alianza-lima-universitario-bombos-copa-libertadores-2027-posibles-rivales-y-cuando-sera-el-sorteo-para-conocer-cruces-noticia/",
+      "titular": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores",
+      "resumen": "El DT, tras su salida del Globo luego de quedar afuera en octavos de los playoffs del Clausura, fue confirmado en un nuevo club.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/futbol-internacional/diego-martinez-nuevo-equipo-campeon-copa-libertadores_0_YEcIOA6SuU.html",
       "etiqueta": "Copas",
-      "alt": "Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces (según Depor)"
+      "alt": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores (según Olé)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nmartes 15 de diciembre de 2026\n\n1️⃣ Conmebol coloca a Bolívar en el puesto 21 y a The Strongest en la ubicación 46\n2️⃣ Mineros y ABB juegan el primer duelo del indirecto en la Villa Imperial\n3️⃣ Alain Baroja alzó un nuevo título con Always Ready y clasificó a la Copa Libertadores\n4️⃣ Oriente y Guabirá apuntan a la Sudamericana\n5️⃣ Godoy y una frase con destinatarios tras la consagración: \"Hoy ganó el fútbol\"\n6️⃣ Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest #Bolívar",
-  "zip": "ghatu-deportes-carrusel-2026-12-15.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 16 de diciembre de 2026\n\n1️⃣ La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027\n2️⃣ Hugo Rojas fue el futbolista con más partidos disputados en la División Profesional\n3️⃣ Los pilares de Always Ready para conseguir el Bicampeonato\n4️⃣ Clasificación y resultados de la Liga Boliviana Apertura 2026-2027\n5️⃣ “De vuelta a casa”: el sorpresivo nuevo equipo de Martín Cauteruccio para la temporada 2027\n6️⃣ Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #DivisiónProfesional #CopaLibertadores #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-16.zip"
 }
