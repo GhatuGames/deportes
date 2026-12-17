@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-17",
+  "fechaTexto": "jueves 17 de diciembre de 2026",
+  "generado": "2026-12-17T12:30:23Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, jueves 17 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "ABB da un golpe de autoridad en Potosí: golea 1-4 a CD Mineros y queda a un paso de la permanencia",
+      "resumen": "Con el oficio de quien ya sabe jugar estas instancias límite, el Club ABB dio un paso gigante para asegurar su plaza en la División Profesional tras imponerse con una contundente goleada.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/abb-da-golpe-autoridad-potosi-golea-1-4-cd-mineros-queda-paso-permanencia/202612162137221000606.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "ABB da un golpe de autoridad en Potosí: golea 1-4 a CD Mineros y queda a un paso de la permanencia (según Opinión)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026",
+      "resumen": "Ningún club de la División Profesional mantuvo al mismo entrenador durante toda la temporada 2026. GV San José fue el equipo que más técnicos utilizó, con seis. Conocé cuántos y cuáles.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/45-tecnicos-16-clubes-asi-movieron-banquillos-futbol-boliviano-2026_1797457370",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026 (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "¿Guabirá o Nacional? Oriente conocerá este jueves a su rival en la Copa Sudamericana",
+      "resumen": "¿Guabirá o Nacional? Oriente conocerá este jueves a su rival en la Copa Sudamericana.",
+      "medio": "eju.tv",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnFWQk9ucUtYRFRfWGN5ZmtpMGVXc2NyejhnVE5NRkdTSXZJUGxMM2ZJUHlCMklYdDlzNUNqcldNaWJPWWMzanl1VVRWSW56S0NLanB3RGItdFNVVmQyZmt4VHpibURmU3dLdTRWU0tlbkJBa0g1R0JPSzh0VzNGWWp5a25HMmswN3c3U3hYbVYtU0t0djlsV3I0SHlxRnlfWFk4YjRUeU42dw?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "¿Guabirá o Nacional? Oriente conocerá este jueves a su rival en la Copa Sudamericana (según eju.tv)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante",
+      "resumen": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante.",
+      "medio": "El Deber",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM1MnVXTUlXeld5MkJjY3kxTVBHTzZrdjZqQWNQQVlhcEE2XzlkWE1xS2JpUkhUUlE0dG52eThBTGFRaVdRSkd6eGZHdzBRTWd5c3E1MVNGZE9yT1U5dUpvaVE0S1ZxNlJTYjYxdkREV0pBdkhIU0dOcjl1X2N5NF9FU0RmNURFTjY0dVlsNW5lTEZXcEkzVUdoUVJhTENDQUFpS1ViWW4?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Kevin Villegas confirma su llegada a Bolívar",
+      "resumen": "Kevin Villegas confirmó su llegada a Bolívar tras su paso por Real Potosí. El defensor colombiano espera completar su naturalización para jugar como boliviano y buscar una convocatoria.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/kevin-villegas-confirma-su-fichaje-por-bolivar-y-apunta-a-la-seleccion-boliviana-20261216160847",
+      "etiqueta": "La Verde",
+      "alt": "Kevin Villegas confirma su llegada a Bolívar (según Red Uno)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces",
+      "resumen": "Tras el título de Alianza Lima y el subcampeonato de Universitario, los bombos de la Copa Libertadores 2027 van quedando listos. ¿Cuándo se conocerá los cruces en la fase de grupos?",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-peruano/copa-libertadores/alianza-lima-universitario-bombos-copa-libertadores-2027-posibles-rivales-y-cuando-sera-el-sorteo-para-conocer-cruces-noticia/",
+      "etiqueta": "Copas",
+      "alt": "Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces (según Depor)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\njueves 17 de diciembre de 2026\n\n1️⃣ ABB da un golpe de autoridad en Potosí: golea 1-4 a CD Mineros y queda a un paso de la permanencia\n2️⃣ 45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026\n3️⃣ ¿Guabirá o Nacional? Oriente conocerá este jueves a su rival en la Copa Sudamericana\n4️⃣ Libertadores: Real Potosí comenzará de local; The Strongest, de visitante\n5️⃣ Kevin Villegas confirma su llegada a Bolívar\n6️⃣ Salen los rivales de Alianza Lima y Universitario: así van los bombos de la Copa Libertadores y posibles cruces\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-17.zip"
+}
