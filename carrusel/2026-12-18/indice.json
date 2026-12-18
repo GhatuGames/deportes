@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-18",
+  "fechaTexto": "viernes 18 de diciembre de 2026",
+  "generado": "2026-12-18T12:33:13Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, viernes 18 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional",
+      "resumen": "El cuadro potosino disputará por séptima vez la Copa Libertadores, certamen en el que no participa desde 2012. Conocé sus antecedentes internacionales y el camino que deberá recorrer.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/real-potosi-vuelve-libertadores-14-anos-decada-competencia-internacional_1797545584",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"",
+      "resumen": "El entrenador de Guabirá se mostró contento por el enfrentamiento ante el equipo refinero en la Sudamericana 2027 y anticipó dos partidos de alta intensidad, con estadios llenos en Montero.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/leo-eguez-fue-sincero-yo-queria-nos-toque-oriente_1797536561",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\" (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Se sortearon las fases previas de la Copa Libertadores y Sudamericana: Independiente Rivadavia enfrentará a The Strongest",
+      "resumen": "El conjunto de Alfredo Berti busca acceder al cuadro principal del torneo continental. Para eso, deberá superar a los bolivianos en la Fase 2.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/17/se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sudamericana-independiente-rivadavia-enfrentara-a-the-strongest/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Se sortearon las fases previas de la Copa Libertadores y Sudamericana: Independiente Rivadavia enfrentará a The Strongest (según Infobae)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Oriente y Guabirá, frente a frente por un lugar en la fase de grupos de la Sudamericana",
+      "resumen": "El sorteo de la Conmebol definió los cruces de la primera fase, que también tendrá a Nacional Potosí frente a Aurora. Los partidos de ida se jugarán en la semana del 3 de marzo.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/oriente-guabira-frente-frente-lugar-sudamericana_1797522885",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Oriente y Guabirá, frente a frente por un lugar en la fase de grupos de la Sudamericana (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Bolivia en 2026: un sueño mundialista frustrado y grandes alegrías fuera del fútbol",
+      "resumen": "El ráquetbol volvió a consolidarse como una de las principales fortalezas del deporte nacional, mientras que la selección de talla baja sorprendió con su cuarto lugar en el Mundial.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/bolivia-2026-sueno-mundialista-frustrado-grandes-alegrias-fuera-futbol_1797539889",
+      "etiqueta": "La Verde · Talla baja",
+      "alt": "Bolivia en 2026: un sueño mundialista frustrado y grandes alegrías fuera del fútbol (según El Deber)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Fue tricampeón con Universitario: presentado como fichaje estrella para disputar la Copa Libertadores",
+      "resumen": "Exfutbolista del cuadro crema, que se coronó en 2025 como tricampeón del fútbol peruano, fue anunciado hoy como refuerzo estelar en Paraguay.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-peruano/descentralizado/universitario-diego-churin-tricampeon-con-los-cremas-fue-anunciado-en-recoleta-de-paraguay-fichaje-estrella-para-la-copa-libertadores-2027-noticia/",
+      "etiqueta": "Copas",
+      "alt": "Fue tricampeón con Universitario: presentado como fichaje estrella para disputar la Copa Libertadores (según Depor)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nviernes 18 de diciembre de 2026\n\n1️⃣ Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional\n2️⃣ Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"\n3️⃣ Se sortearon las fases previas de la Copa Libertadores y Sudamericana: Independiente Rivadavia enfrentará a The Strongest\n4️⃣ Oriente y Guabirá, frente a frente por un lugar en la fase de grupos de la Sudamericana\n5️⃣ Bolivia en 2026: un sueño mundialista frustrado y grandes alegrías fuera del fútbol\n6️⃣ Fue tricampeón con Universitario: presentado como fichaje estrella para disputar la Copa Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest",
+  "zip": "ghatu-deportes-carrusel-2026-12-18.zip"
+}
