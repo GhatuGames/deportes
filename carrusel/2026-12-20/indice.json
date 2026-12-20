@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-20",
+  "fechaTexto": "domingo 20 de diciembre de 2026",
+  "generado": "2026-12-20T12:29:27Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, domingo 20 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Un desenlace dramático en la última jornada y las mayores sorpresas del año: resumen de la temporada de la División profesional",
+      "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} Tras su regreso a la División Profesional de Bolivia, los Realistas regresaron imparables, convirtiéndose.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/desenlace-dramatico-ultima-jornada-mayores-sorpresas-ano-resumen-temporada-division-profesional/202612192018501000746.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Un desenlace dramático en la última jornada y las mayores sorpresas del año: resumen de la temporada de la División profesional (según Opinión)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Real Potosí no le teme a Melgar y revela sus armas para la Copa Libertadores: “Es difícil que nos marquen”",
+      "resumen": "Real Potosí no le teme a Melgar y revela sus armas para la Copa Libertadores: “Es difícil que nos marquen”.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-internacional/copa-libertadores/real-potosi-analiza-a-melgar-y-revela-sus-fortalezas-para-la-copa-libertadores-2027-entrevista-noticia/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Real Potosí no le teme a Melgar y revela sus armas para la Copa Libertadores: “Es difícil que nos marquen” (según Depor)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Terrazas abre la posibilidad de que The Strongest juegue la Libertadores en Villa Ingenio",
+      "resumen": "Terrazas abre la posibilidad de que The Strongest juegue la Libertadores en Villa Ingenio.",
+      "medio": "Erbol",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzZHa2plb1JwQm9Uc3RNRDdiU2NhVHlVRjNwaDd0amd5dFZCX2RjRDZhYy1JTXB3WlZ2cnRpamRoeXVOcW1Eb1dnLUNPaGloTHFEMHM5UmVfN2x0OFRWQm1UWmxmMUR1cnU0OUVUVlF3OF9WdlBnTW9Vd2EtcnU1TlF3SnRPbDNhdm1EeXM0XzBxc2Q0RGJ0NnpPT001bWNZQWR0MzRBamhIS2hGaDhTamw4V04?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Terrazas abre la posibilidad de que The Strongest juegue la Libertadores en Villa Ingenio (según Erbol)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Patricio 'Pato' Rodríguez anticipa su salida y Batallini se despide de Bolívar",
+      "resumen": "La Academia paceña comienza a registrar sus primeras salidas tras perder el título de la temporada. Ambos futbolistas anunciaron su alejamiento a través de sus redes sociales.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/patricio-pato-rodriguez-anticipa-salida-batallini-despide-bolivar_1797719148",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Patricio 'Pato' Rodríguez anticipa su salida y Batallini se despide de Bolívar (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "La Sub-20 se concentra después de navidad",
+      "resumen": "La selección boliviana Sub-20 comenzará su concentración el próximo 28 de diciembre con el objetivo de encarar la recta final de su preparación para el Sudamericano.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/19/la-sub-20-se-concentra-despues-de-navidad/",
+      "etiqueta": "La Verde",
+      "alt": "La Sub-20 se concentra después de navidad (según El Diario)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca",
+      "resumen": "Tras el 4-0 ante Belgrano, el presidente de River celebró el título, destacó a Ponzio, se ilusionó con lo que viene.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/river-plate/river-plate-stefano-di-carlo_0_mplWYeQ45g.html",
+      "etiqueta": "Copas",
+      "alt": "Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca (según Olé)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\ndomingo 20 de diciembre de 2026\n\n1️⃣ Un desenlace dramático en la última jornada y las mayores sorpresas del año: resumen de la temporada de la División profesional\n2️⃣ Real Potosí no le teme a Melgar y revela sus armas para la Copa Libertadores: “Es difícil que nos marquen”\n3️⃣ Terrazas abre la posibilidad de que The Strongest juegue la Libertadores en Villa Ingenio\n4️⃣ Patricio 'Pato' Rodríguez anticipa su salida y Batallini se despide de Bolívar\n5️⃣ La Sub-20 se concentra después de navidad\n6️⃣ Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #TheStrongest #Bolívar #BocaJuniors",
+  "zip": "ghatu-deportes-carrusel-2026-12-20.zip"
+}
