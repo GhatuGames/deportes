@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-21",
-  "fechaTexto": "lunes 21 de diciembre de 2026",
-  "generado": "2026-12-21T12:41:34Z",
+  "fecha": "2026-12-22",
+  "fechaTexto": "martes 22 de diciembre de 2026",
+  "generado": "2026-12-22T18:35:06Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, lunes 21 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, martes 22 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "ABB goleó a Mineros y aseguró su permanencia en la División Profesional",
-      "resumen": "ABB goleó a Mineros y aseguró su permanencia en la División Profesional.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/abb-goleo-mineros-aseguro-permanencia-division-profesional_1797801969",
+      "titular": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20",
+      "resumen": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20.",
+      "medio": "La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RaZDluVDduQmpPU3JiTmgya3gzWGh3Sy1IdWlvblFzQWtrOWdQSUVZd1hlTkJGZHRVdGZfTFktaFZWLUc3cEVZUW5YMWFXdDI0RG5WcjdpSjI2bGRMd0dCX20zbWRSM1RRbWdzaU9JX0pjVmozVjNGTlcweFRjMzZ0REpWR25JY3FpRkRCV1R2S3I4MTFPNA?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "ABB goleó a Mineros y aseguró su permanencia en la División Profesional (según El Deber)"
+      "alt": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20 (según La Patria Bolivia)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "ABB gana el indirecto y conserva su plaza en la División Profesional",
-      "resumen": "ABB gana el indirecto y conserva su plaza en la División Profesional.",
-      "medio": "Visión 360",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnJNZWxZQTVTWWxWUm55LUlqb0Q3X0otWDRmdTJHVHZuODdyQjJHVlNWdmxITkFBOXpIWmljQTVNby1zRlZ0cDNLZXVVVEVmQU9QRE9PbWFscDhPT2RuOEFrd2dyTmh4eDFhMS1ENllOdUlTTllpRkpYbzJEN2tBSTcySGxOVTdqZTgzaEo2T0FBalExVnJZV2dLcWEwYWk2eDRkN2c2V2IxNmR4VE5qMUItdGJ6X2dmSnZV0gHAAUFVX3lxTE5qdml1NDAwdWVyeWNpMHNYdC1iVWNWZG5weTB2dEtLa2Y2LS10YXMwd1JIMkwwV0ZwSDdmX1ZNajF2RlpqYWg1dXFXT3R2S2VDM0lrbzdsb1FNWDExNkRyYVVUeGxLR0VmZmNLdUpqMlRia0FYNXhCSTlpMHI3VWpSMmdrbEtEM0F2NTFSaDBYb2N6eTUza0didUlNQ2Jmc3VqaGc5MUZ5ZkNNWlp6b3p5NUlzTzE2bFV1ajlQUkstYw?oc=5",
+      "titular": "La Copa Santa Cruz está de vuelta",
+      "resumen": "El torneo se volverá a disputar con equipos de la ACF. Los clubes de la División Profesional fueron invitados por la organización.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/copa-santa-cruz-esta-vuelta_1797885641",
       "etiqueta": "Fútbol boliviano",
-      "alt": "ABB gana el indirecto y conserva su plaza en la División Profesional (según Visión 360)"
+      "alt": "La Copa Santa Cruz está de vuelta (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "ABB asegura fácil su continuidad en la División Profesional",
-      "resumen": "ABB asegura fácil su continuidad en la División Profesional.",
-      "medio": "Brújula Digital",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHIyeDBxRlJvV1NlTkRmVXlWV2NMZDRKbmRkN3IyYzBaZVRjVXlibGtURUlaTmhrZlhYWlF5R2M2anU2ZzV5WFd2RFZETEdVT2RxZXF2TlFRM0xRR0d2aGNlUXdXWE5Za2VKdXBIN1RabWxYajhwNnNKai1CNS1iT0plZEZLQW92dHB6cnVjcVd5bWlTUm5qSUdJS3c2VThuMHFrUWh4SEZjbFg4c1Flb0NJRQ?oc=5",
+      "titular": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027",
+      "resumen": "Guabirá-Oriente Petrolero y Nacional Potosí-Aurora son las llaves bolivianas de la primera fase de la Copa Sudamericana 2027, sorteada este jueves en Luque (Paraguay).",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/oriente-guabira-nacional-potosi-aurora-cruces-bolivianos-sudamericana-2027/202612211256561000803.html",
       "etiqueta": "Fútbol boliviano",
-      "alt": "ABB asegura fácil su continuidad en la División Profesional (según Brújula Digital)"
+      "alt": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027 (según Opinión)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Concluye la temporada, ABB busca confirmar su permanencia en la División Profesional",
-      "resumen": "Concluye la temporada, ABB busca confirmar su permanencia en la División Profesional.",
-      "medio": "Visión 360",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX0Rfbk81MHNrNDdZT0ZmYTg3MWRReDNYdUlvaUplcnNreDdlX0JXdE9ockZxT1I4U0JGN3ljU2MwRXQyU0ZkUWtITllpeHJOOWxhd01pc3FadDZUVThVVjR3dU5yWjZqVFp6YXZXM3lzanRMUGZTMVV1R0RRck93eDVLbFF1a01JR3M3ZXVWS01tNUVxNG92SXJ4SmZNNXlEQlNXaXJQeGd4UWkyZ0ZVdmVzSXF0ZFNPRWZvZVMwRjhUbnF0NHNCT2dQTUN5NTTSAdQBQVVfeXFMUDFRR3NHcXI5UzRGamVGS1ZWeVRmVWkzdjd6T1RKbVRBX0JvZG5sdXVGWGpvMm45QWk0SEFlNnQ5ZURISXlTdW1yVUJ2T3J4SlduTXdIWG5LTDdHLVE0ODFpeko4eTBxTURIcmFyaGhGVFV2RkRiQzE0azF6aEdfRkV3eWl2MjRrMmtRdGVFb2RaUGtsOHZyakdoTmpORUR1RmtqUmxwV0MyZmRRb3NjUDZEcU5RdlNQQUtoeXJQQnNOcUcya3oxZnVxSkp0MnBMd2JRR2o?oc=5",
+      "titular": "Cuatro clubes bolivianos jugarán la Sudamericana 2027",
+      "resumen": "La próxima edición del torneo continental tendrá una particularidad especial para el fútbol boliviano. Los clubes nacionales ya tienen definidos sus desafíos y habrá un acontecimiento.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/esta-tu-equipo-estos-son-los-clubes-bolivianos-que-jugaran-la-sudamericana-2027-20261221123443",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Concluye la temporada, ABB busca confirmar su permanencia en la División Profesional (según Visión 360)"
+      "alt": "Cuatro clubes bolivianos jugarán la Sudamericana 2027 (según Red Uno)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "La Selección de Bolivia se alista para concentrar de cara al Sub-20",
-      "resumen": "La Selección de Bolivia se alista para concentrar de cara al Sub-20.",
-      "medio": "El País Tarija",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGdwUVYtSGt5M2tqSGJLV19YWXk2c1VoSy1wb0Z1WnJwczE2dUtqeVZldTdWV0I2WDdGS2o3Y1hpX2JzTjJ0YmpwSXhYUmtzZUs1N01uVEhoa3V2aktRQVZGQ2NoTW9xRWJ4V2VDWkRwRTJBUzRpdjRnU2ZWdE10T0JXTTM3UXRPTzhKTHAtT3cwb2cwUkVqd0pVT0JvTjF1OTFlbUpYLVRrLU44?oc=5",
+      "titular": "Viscarra tiene ofertas y está a punto de tomar una decisión",
+      "resumen": "El arquero de la selección boliviana se encuentra sin equipo desde mediados de 2026. En contacto con DIEZ, aseguró que está cerca de tomar una decisión sobre su próximo destino, aunque.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/viscarra-tiene-ofertas-esta-punto-tomar-decision_1797943005",
       "etiqueta": "La Verde",
-      "alt": "La Selección de Bolivia se alista para concentrar de cara al Sub-20 (según El País Tarija)"
+      "alt": "Viscarra tiene ofertas y está a punto de tomar una decisión (según El Deber)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca",
-      "resumen": "Tras el 4-0 ante Belgrano, el presidente de River celebró el título, destacó a Ponzio, se ilusionó con lo que viene.",
-      "medio": "Olé",
-      "url": "https://www.ole.com.ar/river-plate/river-plate-stefano-di-carlo_0_mplWYeQ45g.html",
+      "titular": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes",
+      "resumen": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes.",
+      "medio": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSmZBMVRkY05vYzROMFJwdE1fVnZyemZhdlROQ3d4T3prX2pSMTlaUnU5aXo3QWxVa1Z0OGc3X09qeHVrR2JLTm5HNThMekpsZGdNSkRvUlRRc3B6b2ZQVDhCQW0tZ3RmZDZLWFVtbDhtWG9TQ1E0ODkyaXlrdDR6Nm0wOXFwdmkxMTIzZ0Z4WXAzN0llNHp2STZoWHM5Skt4X3U2clh3RjN6a3dicEVyYm42T1hHSzAzMklGOWNseVNmMGN0Zk9hSWtSUVpReWJUaTlsdXNpR3lpOG9TZEZfRjdNanVzb3RKUEtBTUVfa29WczhmYzJraFdIck3SAZcCQVVfeXFMTTh5RkJYT2xkMHBEZkk4dnBjaHByanNpbkl0RVdjeGk5MmFXM0pQTXd1dW1pcGpCUVJpRk1MMGppQURHdWNsY0FhbFpxLUo3QmZZeEh4bVVpWjZtaUtTQ0xYWEMxVnVTcUxJX1pibzNhUjBlYzV0bDlLNVhUc2FuSGlNSjFuUUdITF81WGF5UlZaekJlYzk2WXJFOU5oWWdzX0FEMUFuRDRTcUtXeUYybW80eDhIanB4WVg2d1lqc1VPbWhGUWdrX1BqQ0l4Zk9CRWhlSlNjaFEzQmdveHhxbXdfOWk5eVUtSVJrVXJ1clhMcHlUeEpodDZaVzJYNENoeUdQWDBldExCQlZRSldIUXl2OWR6VWpn?oc=5",
       "etiqueta": "Copas",
-      "alt": "Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca (según Olé)"
+      "alt": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes (según Infobae)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nlunes 21 de diciembre de 2026\n\n1️⃣ ABB goleó a Mineros y aseguró su permanencia en la División Profesional\n2️⃣ ABB gana el indirecto y conserva su plaza en la División Profesional\n3️⃣ ABB asegura fácil su continuidad en la División Profesional\n4️⃣ Concluye la temporada, ABB busca confirmar su permanencia en la División Profesional\n5️⃣ La Selección de Bolivia se alista para concentrar de cara al Sub-20\n6️⃣ Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #BocaJuniors",
-  "zip": "ghatu-deportes-carrusel-2026-12-21.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nmartes 22 de diciembre de 2026\n\n1️⃣ San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20\n2️⃣ La Copa Santa Cruz está de vuelta\n3️⃣ Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027\n4️⃣ Cuatro clubes bolivianos jugarán la Sudamericana 2027\n5️⃣ Viscarra tiene ofertas y está a punto de tomar una decisión\n6️⃣ De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2026-12-22.zip"
 }
