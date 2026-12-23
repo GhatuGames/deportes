@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-23",
+  "fechaTexto": "miércoles 23 de diciembre de 2026",
+  "generado": "2026-12-23T18:29:50Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 23 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready",
+      "resumen": "El uruguayo puso fin a su etapa en el conjunto cruceño y afrontará un nuevo desafío con el equipo paceño, que disputará la fase de grupos de la Copa Libertadores.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/matias-abisab-deja-blooming-convierte-nuevo-refuerzo-always-ready_1797970388",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027",
+      "resumen": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblZKQ0NZNTBva3llUnNMcHFsRy1nOGY5aDF5ZlRoRlc2VUFsX1h6TllfYXk0bGxXZm84bHNYTkpmLTF6bnJZUVNlX19zYmlwV0N4Ti1kbWpfTmwtcFFDMnBIZGZxOHRpZjBrUHBwdElfaWx1RUdzNXA3S0JkZmNvdndKZG96UTNzRDRzU2F4S1BpRGN1eHdydFRIR3l0SDVvOUloTnA5V3o0SjdhZDN5Wi0zeVMtY0U?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027 (según El Potosí)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año",
+      "resumen": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año.",
+      "medio": "Correo del Sur",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdkhkREVtX1pJUzdSMDZOcnlNc3FHa2tMUEVrd1NURHo1dnhETlZKdy05OXFSQXVsU0VrUlp4eVhUSy1RUHBqc1VCbENQLU5FSklnd3pvOUtTRjdwSTZ5UkkxLTBxSDlDREpvSzYwNjVKNjU5RlVjeno2ckRxUzFSMkdiRDQyU0hjc1pFbFp5LUE3NlRrU3ZXaEpaeGRPbHVXODNGVGwtNFplZXkydG9IU3VFX0VmSTlBbEZ4TVA0bldhalFBWldfUjZ3VGJOcElZQU5NQ2RlQ3VPZnkydzA3REZGRG92UEIxNkpJaFpVOC1EUzFONkhDUzdiMEJLUTRTZ0wyYUV0X0pUVXRXSzVTMGZWR3EyV1hxOXc?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año (según Correo del Sur)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026",
+      "resumen": "El fútbol boliviano percibió $us 12.430.000 y quedó en el último lugar de la distribución de premios, encabezada por Brasil y Argentina, según los datos publicados por la Conmebol.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/bolivia-pais-menos-dinero-recibio-premios-conmebol-2026_1797978208",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026 (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones",
+      "resumen": "El goleador histórico de la Selección Boliviana, Marcelo Moreno Martins, protagonizó un viral reto futbolístico que desató todo tipo de reacciones en el continente.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/martins-considera-mejor-que-falcao-cavani-palermo-nivel-selecciones-solo-pone-encima-suarez/202612221310551000861.html",
+      "etiqueta": "La Verde",
+      "alt": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones (según Opinión)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores",
+      "resumen": "El cuadro brasileño logró una campaña histórica en el 2026, donde ‘Ney’ fue uno de los grandes protagonistas y ahora buscarán juntos un título en la próxima temporada.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-internacional/brasil/santos-confirmo-renovacion-de-neymar-en-su-regreso-a-la-copa-libertadores-2027-noticia/",
+      "etiqueta": "Copas",
+      "alt": "Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores (según Depor)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 23 de diciembre de 2026\n\n1️⃣ Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready\n2️⃣ Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027\n3️⃣ Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año\n4️⃣ Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026\n5️⃣ Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones\n6️⃣ Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-23.zip"
+}

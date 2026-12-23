@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-22",
-  "fechaTexto": "martes 22 de diciembre de 2026",
-  "generado": "2026-12-22T18:35:06Z",
+  "fecha": "2026-12-23",
+  "fechaTexto": "miércoles 23 de diciembre de 2026",
+  "generado": "2026-12-23T18:29:50Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, martes 22 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 23 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20",
-      "resumen": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20.",
-      "medio": "La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RaZDluVDduQmpPU3JiTmgya3gzWGh3Sy1IdWlvblFzQWtrOWdQSUVZd1hlTkJGZHRVdGZfTFktaFZWLUc3cEVZUW5YMWFXdDI0RG5WcjdpSjI2bGRMd0dCX20zbWRSM1RRbWdzaU9JX0pjVmozVjNGTlcweFRjMzZ0REpWR25JY3FpRkRCV1R2S3I4MTFPNA?oc=5",
+      "titular": "Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready",
+      "resumen": "El uruguayo puso fin a su etapa en el conjunto cruceño y afrontará un nuevo desafío con el equipo paceño, que disputará la fase de grupos de la Copa Libertadores.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/matias-abisab-deja-blooming-convierte-nuevo-refuerzo-always-ready_1797970388",
       "etiqueta": "Fútbol boliviano",
-      "alt": "San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20 (según La Patria Bolivia)"
+      "alt": "Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready (según El Deber)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "La Copa Santa Cruz está de vuelta",
-      "resumen": "El torneo se volverá a disputar con equipos de la ACF. Los clubes de la División Profesional fueron invitados por la organización.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/copa-santa-cruz-esta-vuelta_1797885641",
+      "titular": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027",
+      "resumen": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblZKQ0NZNTBva3llUnNMcHFsRy1nOGY5aDF5ZlRoRlc2VUFsX1h6TllfYXk0bGxXZm84bHNYTkpmLTF6bnJZUVNlX19zYmlwV0N4Ti1kbWpfTmwtcFFDMnBIZGZxOHRpZjBrUHBwdElfaWx1RUdzNXA3S0JkZmNvdndKZG96UTNzRDRzU2F4S1BpRGN1eHdydFRIR3l0SDVvOUloTnA5V3o0SjdhZDN5Wi0zeVMtY0U?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "La Copa Santa Cruz está de vuelta (según El Deber)"
+      "alt": "Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027 (según El Potosí)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027",
-      "resumen": "Guabirá-Oriente Petrolero y Nacional Potosí-Aurora son las llaves bolivianas de la primera fase de la Copa Sudamericana 2027, sorteada este jueves en Luque (Paraguay).",
-      "medio": "Opinión",
-      "url": "https://www.opinion.com.bo/deportes/oriente-guabira-nacional-potosi-aurora-cruces-bolivianos-sudamericana-2027/202612211256561000803.html",
+      "titular": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año",
+      "resumen": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año.",
+      "medio": "Correo del Sur",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdkhkREVtX1pJUzdSMDZOcnlNc3FHa2tMUEVrd1NURHo1dnhETlZKdy05OXFSQXVsU0VrUlp4eVhUSy1RUHBqc1VCbENQLU5FSklnd3pvOUtTRjdwSTZ5UkkxLTBxSDlDREpvSzYwNjVKNjU5RlVjeno2ckRxUzFSMkdiRDQyU0hjc1pFbFp5LUE3NlRrU3ZXaEpaeGRPbHVXODNGVGwtNFplZXkydG9IU3VFX0VmSTlBbEZ4TVA0bldhalFBWldfUjZ3VGJOcElZQU5NQ2RlQ3VPZnkydzA3REZGRG92UEIxNkpJaFpVOC1EUzFONkhDUzdiMEJLUTRTZ0wyYUV0X0pUVXRXSzVTMGZWR3EyV1hxOXc?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027 (según Opinión)"
+      "alt": "Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año (según Correo del Sur)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Cuatro clubes bolivianos jugarán la Sudamericana 2027",
-      "resumen": "La próxima edición del torneo continental tendrá una particularidad especial para el fútbol boliviano. Los clubes nacionales ya tienen definidos sus desafíos y habrá un acontecimiento.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/esta-tu-equipo-estos-son-los-clubes-bolivianos-que-jugaran-la-sudamericana-2027-20261221123443",
+      "titular": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026",
+      "resumen": "El fútbol boliviano percibió $us 12.430.000 y quedó en el último lugar de la distribución de premios, encabezada por Brasil y Argentina, según los datos publicados por la Conmebol.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/bolivia-pais-menos-dinero-recibio-premios-conmebol-2026_1797978208",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Cuatro clubes bolivianos jugarán la Sudamericana 2027 (según Red Uno)"
+      "alt": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026 (según El Deber)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Viscarra tiene ofertas y está a punto de tomar una decisión",
-      "resumen": "El arquero de la selección boliviana se encuentra sin equipo desde mediados de 2026. En contacto con DIEZ, aseguró que está cerca de tomar una decisión sobre su próximo destino, aunque.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/viscarra-tiene-ofertas-esta-punto-tomar-decision_1797943005",
+      "titular": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones",
+      "resumen": "El goleador histórico de la Selección Boliviana, Marcelo Moreno Martins, protagonizó un viral reto futbolístico que desató todo tipo de reacciones en el continente.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/martins-considera-mejor-que-falcao-cavani-palermo-nivel-selecciones-solo-pone-encima-suarez/202612221310551000861.html",
       "etiqueta": "La Verde",
-      "alt": "Viscarra tiene ofertas y está a punto de tomar una decisión (según El Deber)"
+      "alt": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones (según Opinión)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes",
-      "resumen": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes.",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSmZBMVRkY05vYzROMFJwdE1fVnZyemZhdlROQ3d4T3prX2pSMTlaUnU5aXo3QWxVa1Z0OGc3X09qeHVrR2JLTm5HNThMekpsZGdNSkRvUlRRc3B6b2ZQVDhCQW0tZ3RmZDZLWFVtbDhtWG9TQ1E0ODkyaXlrdDR6Nm0wOXFwdmkxMTIzZ0Z4WXAzN0llNHp2STZoWHM5Skt4X3U2clh3RjN6a3dicEVyYm42T1hHSzAzMklGOWNseVNmMGN0Zk9hSWtSUVpReWJUaTlsdXNpR3lpOG9TZEZfRjdNanVzb3RKUEtBTUVfa29WczhmYzJraFdIck3SAZcCQVVfeXFMTTh5RkJYT2xkMHBEZkk4dnBjaHByanNpbkl0RVdjeGk5MmFXM0pQTXd1dW1pcGpCUVJpRk1MMGppQURHdWNsY0FhbFpxLUo3QmZZeEh4bVVpWjZtaUtTQ0xYWEMxVnVTcUxJX1pibzNhUjBlYzV0bDlLNVhUc2FuSGlNSjFuUUdITF81WGF5UlZaekJlYzk2WXJFOU5oWWdzX0FEMUFuRDRTcUtXeUYybW80eDhIanB4WVg2d1lqc1VPbWhGUWdrX1BqQ0l4Zk9CRWhlSlNjaFEzQmdveHhxbXdfOWk5eVUtSVJrVXJ1clhMcHlUeEpodDZaVzJYNENoeUdQWDBldExCQlZRSldIUXl2OWR6VWpn?oc=5",
+      "titular": "Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores",
+      "resumen": "El cuadro brasileño logró una campaña histórica en el 2026, donde ‘Ney’ fue uno de los grandes protagonistas y ahora buscarán juntos un título en la próxima temporada.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-internacional/brasil/santos-confirmo-renovacion-de-neymar-en-su-regreso-a-la-copa-libertadores-2027-noticia/",
       "etiqueta": "Copas",
-      "alt": "De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes (según Infobae)"
+      "alt": "Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores (según Depor)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nmartes 22 de diciembre de 2026\n\n1️⃣ San Antonio campeón de la Sub-19, jugará Copa Libertadores Sub-20\n2️⃣ La Copa Santa Cruz está de vuelta\n3️⃣ Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027\n4️⃣ Cuatro clubes bolivianos jugarán la Sudamericana 2027\n5️⃣ Viscarra tiene ofertas y está a punto de tomar una decisión\n6️⃣ De ser campeón de la Copa Sudamericana a jugar en la Liga 1 2027: el defensa que llegará para Universitario de Deportes\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #SanAntonio",
-  "zip": "ghatu-deportes-carrusel-2026-12-22.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 23 de diciembre de 2026\n\n1️⃣ Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready\n2️⃣ Luciano Romero se suma a Real Potosí para jugar la Copa Libertadores 2027\n3️⃣ Siete clubes anunciaron que encararán la temporada 2027 de la División Profesional con entrenadores bolivianos, una cifra mayor a la de este año\n4️⃣ Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026\n5️⃣ Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones\n6️⃣ Muy lejos de un final: Santos confirmó la renovación de Neymar en su regreso a una Copa Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #Blooming",
+  "zip": "ghatu-deportes-carrusel-2026-12-23.zip"
 }
