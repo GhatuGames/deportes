@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-24",
+  "fechaTexto": "jueves 24 de diciembre de 2026",
+  "generado": "2026-12-24T18:08:23Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, jueves 24 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano",
+      "resumen": "El presidente de la FIFA, Gianni Infantino, envió un mensaje oficial de felicitación al Club Always Ready tras conquistar el título de la División Profesional de Bolivia 2026 y sellar.",
+      "medio": "Opinión",
+      "url": "https://www.opinion.com.bo/deportes/gianni-infantino-saluda-always-ready-coronarse-bicampeon-futbol-boliviano/202612231222161000894.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano (según Opinión)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "El 29 de enero arranca el fútbol en Bolivia",
+      "resumen": "El Diario El Consejo Superior de la División Profesional, reunido esta noche de forma virtual, definió que el primer torneo del año, la Copa Bolivia arrancará el 29 de enero, además.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/24/el-29-de-enero-arranca-el-futbol-en-bolivia/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "El 29 de enero arranca el fútbol en Bolivia (según El Diario)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "Estos son los clubes bolivianos clasificados a la Libertadores 2027",
+      "resumen": "Always Ready, Bolívar, The Strongest y Real Potosí representarán al país en el torneo continental. Dos ingresarán directamente a la fase de grupos, mientras que los otros comenzarán desde.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/esta-tu-equipo-estos-son-los-clubes-bolivianos-clasificados-a-la-libertadores-2027-20261223125215",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Estos son los clubes bolivianos clasificados a la Libertadores 2027 (según Red Uno)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
+      "resumen": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial",
+      "resumen": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial.",
+      "medio": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQUp3U2lyc3BmMkhsa3lwN1c4ZmIxT1M2U0x1b09PXzNFTU5GWHA3bzZtQ3VaMnZyVjRVY21RbzU0MHJmeU82QVpmcTdmRlYtRk5hVXNoVjJLd0FkTGFKRGJXcFhXNXBEMDhQbHBUUFpVaUFRMDVVREc4SFZPZ3FGdHJjZUFSZk55TmdrNDJZNjEteE9xbVNWdmFIN0xUUDdaQUFZUGFXTFk1S3ZpOUlRMEdYU2NicXlOWWdFZlBlNkxHRjhRVS1udnhUcHAzOXNtbDlkaTBCRHp2RGs?oc=5",
+      "etiqueta": "La Verde",
+      "alt": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial (según Prensa Mercosur)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Pezzolano, nueva esperanza del Botafogo",
+      "resumen": "El ex del Valladolid buscará devolver el club carioca a la élite brasileña. Botafogo ganó el doblete Libertadores-Brasileirão hace solo dos años.",
+      "medio": "AS",
+      "url": "https://as.com/futbol/internacional/pezzolano-la-nueva-esperanza-del-botafogo-f202612-n/",
+      "etiqueta": "Copas",
+      "alt": "Pezzolano, nueva esperanza del Botafogo (según AS)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\njueves 24 de diciembre de 2026\n\n1️⃣ Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano\n2️⃣ El 29 de enero arranca el fútbol en Bolivia\n3️⃣ Estos son los clubes bolivianos clasificados a la Libertadores 2027\n4️⃣ El Consejo de la División Profesional se reunirá este miércoles de forma virtual\n5️⃣ Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial\n6️⃣ Pezzolano, nueva esperanza del Botafogo\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #TheStrongest #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-24.zip"
+}
