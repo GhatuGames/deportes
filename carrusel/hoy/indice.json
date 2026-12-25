@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-24",
-  "fechaTexto": "jueves 24 de diciembre de 2026",
-  "generado": "2026-12-24T18:08:23Z",
+  "fecha": "2026-12-25",
+  "fechaTexto": "viernes 25 de diciembre de 2026",
+  "generado": "2026-12-25T18:09:54Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, jueves 24 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, viernes 25 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano",
-      "resumen": "El presidente de la FIFA, Gianni Infantino, envió un mensaje oficial de felicitación al Club Always Ready tras conquistar el título de la División Profesional de Bolivia 2026 y sellar.",
-      "medio": "Opinión",
-      "url": "https://www.opinion.com.bo/deportes/gianni-infantino-saluda-always-ready-coronarse-bicampeon-futbol-boliviano/202612231222161000894.html",
+      "titular": "Así arrancará el fútbol boliviano el 2027: fecha, formato y premios",
+      "resumen": "El Consejo Superior de la División Profesional aprobó un campeonato inicial por grupos, que comenzará el 29 de enero.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/el-futbol-boliviano-ya-tiene-formato-para-el-2027-conozca-como-se-jugaran-los-torneos-20261224094015",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano (según Opinión)"
+      "alt": "Así arrancará el fútbol boliviano el 2027: fecha, formato y premios (según Red Uno)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "El 29 de enero arranca el fútbol en Bolivia",
-      "resumen": "El Diario El Consejo Superior de la División Profesional, reunido esta noche de forma virtual, definió que el primer torneo del año, la Copa Bolivia arrancará el 29 de enero, además.",
+      "titular": "Always Ready oficializa el fichaje del brasileño Bruno Sávio",
+      "resumen": "Con el objetivo de ser protagonista en el plano internacional, Always Ready continúa reforzando su plantel de cara a su participación en la Copa Libertadores 2027.",
       "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/24/el-29-de-enero-arranca-el-futbol-en-bolivia/",
+      "url": "https://www.eldiario.net/portal/2026/12/24/always-ready-oficializa-el-fichaje-del-brasileno-bruno-savio/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "El 29 de enero arranca el fútbol en Bolivia (según El Diario)"
+      "alt": "Always Ready oficializa el fichaje del brasileño Bruno Sávio (según El Diario)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Estos son los clubes bolivianos clasificados a la Libertadores 2027",
-      "resumen": "Always Ready, Bolívar, The Strongest y Real Potosí representarán al país en el torneo continental. Dos ingresarán directamente a la fase de grupos, mientras que los otros comenzarán desde.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/esta-tu-equipo-estos-son-los-clubes-bolivianos-clasificados-a-la-libertadores-2027-20261223125215",
+      "titular": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional",
+      "resumen": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional.",
+      "medio": "Correo del Sur",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2dONWlTOHBKbXplcFdNZjZneDZodlA2U0dkTFhrbVFSTGJDaVA4SEpydVYtV0NCV2ZkN1lZTzBkQk5QSkQ2dG4xTV9Vb29ySW42d3JZOWFRMlMwZXBHbzdORHFidDdTUVNib1otaFFMOEFDT3ZmQ05OdDF2WXNJaTBKV1VLXzcwYmtDSVZpbzkwdXFXZC1obF9qcno2V0kyNXBvUHJCMV81SEpiT2tURVlqRVZVWTZTdk1XZEdEaEk?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Estos son los clubes bolivianos clasificados a la Libertadores 2027 (según Red Uno)"
+      "alt": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional (según Correo del Sur)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
-      "resumen": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
+      "titular": "Real Potosí quiere ser protagonista en la Copa Libertadores",
+      "resumen": "Real Potosí quiere ser protagonista en la Copa Libertadores.",
+      "medio": "El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLW92ejliclozMGUyd24yRXd5UkJndzBqVFhFNnVlbml3QzNid2pxTjBONUNsd0gzOVJkSlBUcEhpdnBhdG1HdE5HYm4xZEFTNXNvZXV1Ql9GMGtLcFNqNjJKVDZmQm9ldmdNU2FuNTJBX2JkQzBtb2ZhbVlmQVNCVXB5THFIMVhIaThzRG96UXJiWDNBeHdJbmVkZENLMmEzc3lGXw?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual (según El Deber)"
+      "alt": "Real Potosí quiere ser protagonista en la Copa Libertadores (según El Potosí)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial",
-      "resumen": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial.",
-      "medio": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQUp3U2lyc3BmMkhsa3lwN1c4ZmIxT1M2U0x1b09PXzNFTU5GWHA3bzZtQ3VaMnZyVjRVY21RbzU0MHJmeU82QVpmcTdmRlYtRk5hVXNoVjJLd0FkTGFKRGJXcFhXNXBEMDhQbHBUUFpVaUFRMDVVREc4SFZPZ3FGdHJjZUFSZk55TmdrNDJZNjEteE9xbVNWdmFIN0xUUDdaQUFZUGFXTFk1S3ZpOUlRMEdYU2NicXlOWWdFZlBlNkxHRjhRVS1udnhUcHAzOXNtbDlkaTBCRHp2RGs?oc=5",
+      "titular": "Billy Viscarra define su futuro entre Europa y Argentina",
+      "resumen": "El arquero de la selección boliviana tiene propuestas y conversaciones con clubes de distintos países. Su padre y representante confirmó que la prioridad es continuar su carrera.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/europa-argentina-o-bolivia-el-futuro-de-billy-viscarra-entra-en-su-etapa-decisiva-20261225091517",
       "etiqueta": "La Verde",
-      "alt": "Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial (según Prensa Mercosur)"
+      "alt": "Billy Viscarra define su futuro entre Europa y Argentina (según Red Uno)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Pezzolano, nueva esperanza del Botafogo",
-      "resumen": "El ex del Valladolid buscará devolver el club carioca a la élite brasileña. Botafogo ganó el doblete Libertadores-Brasileirão hace solo dos años.",
-      "medio": "AS",
-      "url": "https://as.com/futbol/internacional/pezzolano-la-nueva-esperanza-del-botafogo-f202612-n/",
+      "titular": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027",
+      "resumen": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027.",
+      "medio": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZW9UVmlMN2ZmTXFKeDVWOVpqeHJWWWUzbi1ST2xGczdVUE8xblRCT2h4eXBTX0JKcXJzQnVINmg3MXlRLUM3NDltdkJmOUI1V1pHWkNRMkpwbUlVaWt1OXZaNk9CVXB3ZnpuWE45NlVGd3Y1OV9OZG9VZWpvSl9DMmp1akNUNlB5OXY0ZjhuejYxOE1ZQmowNkJKQzliQXJlOXE2bXlzMGFoaDJEVVVuZG9hbFR5MFphQmx4a1p2djZBak8zSTNucTQ4OTI1ZjB2OW1IaXlOcDFIWFFQeWdlSk9rYnR1anE5Q1J5a1ZqNlVLNGxMTnotTzJwX2daWWFFR1lsZ1RCM3BUTkVsRk1YMmJEeGzSAa8CQVVfeXFMT2dvSWJfT2xXQl9RX3hzMFd0NHE4MlBNcXpzekRfMlpzaXk5Y2E2eWJ5TWpMWVRUNGM0N1FmSldTVjdPRXJwSXhfcGNjM0Z1MjBVU1djMUdEbzdzNnVnWHAwdl9KMU41bVdENGtQQVk4aHVZY3RlWVZtM2hkRDVMdUxlUkUzb19hWGNSYTdkYXpWOFdPTV9ZRzA4aHd0SzN4dVdnMGVuNllSVjJ2UnRHT19SQkVVTTI5Y1NIdWZaQ2hxcjRLaUVueXk3cUR1QUYxME5CVmZBejAwR2FsVGtuc3VWWEgzcXBkWWprYllmUVkzQnhOVHR0SlozY1Q4a00xRmdHVHVaOXNSOWtZSTZ3NEgwYjRHeDNoREJfajFEc2l5SUhsbGtfZDU2MmNQd0Q4?oc=5",
       "etiqueta": "Copas",
-      "alt": "Pezzolano, nueva esperanza del Botafogo (según AS)"
+      "alt": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027 (según Infobae)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\njueves 24 de diciembre de 2026\n\n1️⃣ Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano\n2️⃣ El 29 de enero arranca el fútbol en Bolivia\n3️⃣ Estos son los clubes bolivianos clasificados a la Libertadores 2027\n4️⃣ El Consejo de la División Profesional se reunirá este miércoles de forma virtual\n5️⃣ Bolivia — Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial\n6️⃣ Pezzolano, nueva esperanza del Botafogo\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #AlwaysReady #TheStrongest #Bolívar",
-  "zip": "ghatu-deportes-carrusel-2026-12-24.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nviernes 25 de diciembre de 2026\n\n1️⃣ Así arrancará el fútbol boliviano el 2027: fecha, formato y premios\n2️⃣ Always Ready oficializa el fichaje del brasileño Bruno Sávio\n3️⃣ Con un torneo seriado arrancará la temporada 2027 de la División Profesional\n4️⃣ Real Potosí quiere ser protagonista en la Copa Libertadores\n5️⃣ Billy Viscarra define su futuro entre Europa y Argentina\n6️⃣ El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady",
+  "zip": "ghatu-deportes-carrusel-2026-12-25.zip"
 }
