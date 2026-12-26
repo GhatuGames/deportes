@@ -1,58 +1,58 @@
 {
-  "fecha": "2026-12-25",
-  "fechaTexto": "viernes 25 de diciembre de 2026",
-  "generado": "2026-12-25T18:09:54Z",
+  "fecha": "2026-12-26",
+  "fechaTexto": "sábado 26 de diciembre de 2026",
+  "generado": "2026-12-26T17:12:01Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, viernes 25 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 26 de diciembre de 2026"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Así arrancará el fútbol boliviano el 2027: fecha, formato y premios",
-      "resumen": "El Consejo Superior de la División Profesional aprobó un campeonato inicial por grupos, que comenzará el 29 de enero.",
-      "medio": "Red Uno",
-      "url": "https://www.reduno.com.bo/deportes/el-futbol-boliviano-ya-tiene-formato-para-el-2027-conozca-como-se-jugaran-los-torneos-20261224094015",
+      "titular": "Wembanyama gana su partido de la Navidad NBA en Nueva York",
+      "resumen": "San Antonio Spurs venció (93-91) a New York Knicks este viernes 25 de diciembre en el primer partido del Día de Navidad en la NBA, una reedición de la pasada final que mostró la mala.",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/deportes/baloncesto-00163/noticia-wembanyama-gana-partido-navidad-nba-nueva-york-20261225211349.html",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Así arrancará el fútbol boliviano el 2027: fecha, formato y premios (según Red Uno)"
+      "alt": "Wembanyama gana su partido de la Navidad NBA en Nueva York (según Europa Press)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "Always Ready oficializa el fichaje del brasileño Bruno Sávio",
-      "resumen": "Con el objetivo de ser protagonista en el plano internacional, Always Ready continúa reforzando su plantel de cara a su participación en la Copa Libertadores 2027.",
+      "titular": "Supercopa 2027: El torneo que repartirá interesante premio al campeón del fútbol boliviano",
+      "resumen": "La Federación Boliviana de Fútbol propuso tres campeonatos para la temporada 2027, donde se destaca la final a partido único entre los campeones de la Copa y Liga.",
       "medio": "El Diario",
-      "url": "https://www.eldiario.net/portal/2026/12/24/always-ready-oficializa-el-fichaje-del-brasileno-bruno-savio/",
+      "url": "https://www.eldiario.net/portal/2026/12/25/supercopa-2027-el-torneo-que-repartira-interesante-premio-al-campeon-del-futbol-boliviano/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Always Ready oficializa el fichaje del brasileño Bruno Sávio (según El Diario)"
+      "alt": "Supercopa 2027: El torneo que repartirá interesante premio al campeón del fútbol boliviano (según El Diario)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional",
-      "resumen": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional.",
-      "medio": "Correo del Sur",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2dONWlTOHBKbXplcFdNZjZneDZodlA2U0dkTFhrbVFSTGJDaVA4SEpydVYtV0NCV2ZkN1lZTzBkQk5QSkQ2dG4xTV9Vb29ySW42d3JZOWFRMlMwZXBHbzdORHFidDdTUVNib1otaFFMOEFDT3ZmQ05OdDF2WXNJaTBKV1VLXzcwYmtDSVZpbzkwdXFXZC1obF9qcno2V0kyNXBvUHJCMV81SEpiT2tURVlqRVZVWTZTdk1XZEdEaEk?oc=5",
+      "titular": "Torneo Seriado 2027: conozca los grupos y el formato del campeonato",
+      "resumen": "La temporada 2027 del fútbol boliviano no empezará como en años anteriores y los 16 clubes ya conocen en qué serie les tocará jugar.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/conozca-los-grupos-del-torneo-por-serie-que-arranca-en-enero-del-2027-20261225075921",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Con un torneo seriado arrancará la temporada 2027 de la División Profesional (según Correo del Sur)"
+      "alt": "Torneo Seriado 2027: conozca los grupos y el formato del campeonato (según Red Uno)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "Real Potosí quiere ser protagonista en la Copa Libertadores",
-      "resumen": "Real Potosí quiere ser protagonista en la Copa Libertadores.",
-      "medio": "El Potosí",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLW92ejliclozMGUyd24yRXd5UkJndzBqVFhFNnVlbml3QzNid2pxTjBONUNsd0gzOVJkSlBUcEhpdnBhdG1HdE5HYm4xZEFTNXNvZXV1Ql9GMGtLcFNqNjJKVDZmQm9ldmdNU2FuNTJBX2JkQzBtb2ZhbVlmQVNCVXB5THFIMVhIaThzRG96UXJiWDNBeHdJbmVkZENLMmEzc3lGXw?oc=5",
+      "titular": "Gómez se suma a Bolívar y Romero se despide",
+      "resumen": "Gómez se suma a Bolívar y Romero se despide.",
+      "medio": "El Diario",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGxnZ1RqMmVhS3R2VzZLajNpanFyckhGMlFCUWYzcUpmaGI3aE5zUHlUR0NfVlhFSEZWeVgtUXFYZFBjbmlsRDlnMTNlY0RYNmQyNGtHME93eXdQOXNuNEIzOGExVXl2d2tVaEtFanNFYmdEUEFKOE1uekx5bVBJTENCcWZYQl9iUUdVdlRkcnc?oc=5",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Real Potosí quiere ser protagonista en la Copa Libertadores (según El Potosí)"
+      "alt": "Gómez se suma a Bolívar y Romero se despide (según El Diario)"
     },
     {
       "n": 6,
@@ -69,12 +69,12 @@
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027",
-      "resumen": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027.",
-      "medio": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZW9UVmlMN2ZmTXFKeDVWOVpqeHJWWWUzbi1ST2xGczdVUE8xblRCT2h4eXBTX0JKcXJzQnVINmg3MXlRLUM3NDltdkJmOUI1V1pHWkNRMkpwbUlVaWt1OXZaNk9CVXB3ZnpuWE45NlVGd3Y1OV9OZG9VZWpvSl9DMmp1akNUNlB5OXY0ZjhuejYxOE1ZQmowNkJKQzliQXJlOXE2bXlzMGFoaDJEVVVuZG9hbFR5MFphQmx4a1p2djZBak8zSTNucTQ4OTI1ZjB2OW1IaXlOcDFIWFFQeWdlSk9rYnR1anE5Q1J5a1ZqNlVLNGxMTnotTzJwX2daWWFFR1lsZ1RCM3BUTkVsRk1YMmJEeGzSAa8CQVVfeXFMT2dvSWJfT2xXQl9RX3hzMFd0NHE4MlBNcXpzekRfMlpzaXk5Y2E2eWJ5TWpMWVRUNGM0N1FmSldTVjdPRXJwSXhfcGNjM0Z1MjBVU1djMUdEbzdzNnVnWHAwdl9KMU41bVdENGtQQVk4aHVZY3RlWVZtM2hkRDVMdUxlUkUzb19hWGNSYTdkYXpWOFdPTV9ZRzA4aHd0SzN4dVdnMGVuNllSVjJ2UnRHT19SQkVVTTI5Y1NIdWZaQ2hxcjRLaUVueXk3cUR1QUYxME5CVmZBejAwR2FsVGtuc3VWWEgzcXBkWWprYllmUVkzQnhOVHR0SlozY1Q4a00xRmdHVHVaOXNSOWtZSTZ3NEgwYjRHeDNoREJfajFEc2l5SUhsbGtfZDU2MmNQd0Q4?oc=5",
+      "titular": "Alianza Lima blinda su mediocampo: pieza clave renueva hasta la temporada 2028",
+      "resumen": "Alianza Lima aseguró la continuidad de uno de sus campeones de la Liga 1 2026 de cara al bicampeonato y la Copa Libertadores.",
+      "medio": "Depor",
+      "url": "https://depor.com/futbol-peruano/descentralizado/jesus-castillo-alianza-lima-anuncio-su-renovacion-hasta-la-temporada-2028-de-la-liga-1-fichajes-noticia/",
       "etiqueta": "Copas",
-      "alt": "El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027 (según Infobae)"
+      "alt": "Alianza Lima blinda su mediocampo: pieza clave renueva hasta la temporada 2028 (según Depor)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\nviernes 25 de diciembre de 2026\n\n1️⃣ Así arrancará el fútbol boliviano el 2027: fecha, formato y premios\n2️⃣ Always Ready oficializa el fichaje del brasileño Bruno Sávio\n3️⃣ Con un torneo seriado arrancará la temporada 2027 de la División Profesional\n4️⃣ Real Potosí quiere ser protagonista en la Copa Libertadores\n5️⃣ Billy Viscarra define su futuro entre Europa y Argentina\n6️⃣ El campeón de la Copa Sudamericana que podría quedarse con el arco de Universitario: así es el fichaje que evalúa el club crema para 2027\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady",
-  "zip": "ghatu-deportes-carrusel-2026-12-25.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 26 de diciembre de 2026\n\n1️⃣ Wembanyama gana su partido de la Navidad NBA en Nueva York\n2️⃣ Supercopa 2027: El torneo que repartirá interesante premio al campeón del fútbol boliviano\n3️⃣ Torneo Seriado 2027: conozca los grupos y el formato del campeonato\n4️⃣ Gómez se suma a Bolívar y Romero se despide\n5️⃣ Billy Viscarra define su futuro entre Europa y Argentina\n6️⃣ Alianza Lima blinda su mediocampo: pieza clave renueva hasta la temporada 2028\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #CopaLibertadores #Bolívar #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2026-12-26.zip"
 }
