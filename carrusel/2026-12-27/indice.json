@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-27",
+  "fechaTexto": "domingo 27 de diciembre de 2026",
+  "generado": "2026-12-27T17:40:11Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, domingo 27 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Bolívar 2026: Las razones de una corona esquiva",
+      "resumen": "El Club Bolívar concluyó el calendario oficial sin levantar un título de la División Profesional, conformándose con el subcampeonato tras quedar apenas a dos unidades del monarca, Always.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/27/bolivar-2026-las-razones-de-una-corona-esquiva/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Bolívar 2026: Las razones de una corona esquiva (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "El fútbol boliviano apunta a castigar los atrasos salariales desde 2027",
+      "resumen": "Los 16 equipos de la División Profesional podrían estar sujetos a un nuevo mecanismo de fiscalización económica. La propuesta contempla sanciones progresivas para las instituciones.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/futbol-boliviano-apunta-castigar-atrasos-salariales-2027_1798293734",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "El fútbol boliviano apunta a castigar los atrasos salariales desde 2027 (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "División Profesional: ya se conoce la modalidad de los torneos de 2027",
+      "resumen": "División Profesional: ya se conoce la modalidad de los torneos de 2027.",
+      "medio": "Los Tiempos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1J2VXRhUzJ4a0VBN2hjZ1JtRFJIczdlZ2p6aTNkR1BMV2RNVUZRRzJQUGFYM0VOVkd3VEZ5UDFpdVlvMDYycG5OUWk3TU1qM3Z0U1Q3Q2p2ZVRQbnYwQXF4NktHX0I2UXBEZlkzZ2ZqVjFmQkhMNlNLN1BQNXFtdnowYVdvZXY1TGV0cWlfSWVDS0s3Z3pFOXJmb3l5Q0MzaVNKY2VFclcxTW1j?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "División Profesional: ya se conoce la modalidad de los torneos de 2027 (según Los Tiempos)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Always Ready potencia su ofensiva con la llegada de Alex Cáceres",
+      "resumen": "El atacante paraguayo es una de las nuevas incorporaciones del campeón boliviano. Con pasado en Wilstermann y GV San José, llega después de registrar 19 goles en 30 partidos durante.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/always-ready-potencia-ofensiva-llegada-alex-caceres_1798295253",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Always Ready potencia su ofensiva con la llegada de Alex Cáceres (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria",
+      "resumen": "El futbolista del Santos de Brasil y de la selección boliviana fue la principal atracción del encuentro solidario ‘Un gol por una sonrisa’, que reunió a varias figuras del fútbol nacional.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/miguelito-figura-cotoca-vivio-fiesta-solidaria_1798378428",
+      "etiqueta": "La Verde",
+      "alt": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria (según El Deber)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "San Martín remeció el mercado fichando a campeón de la Sudamericana con River Plate: \"Por un año\"",
+      "resumen": "San Martín remeció el mercado fichando a campeón de la Sudamericana con River Plate: \"Por un año\".",
+      "medio": "Diario Libero",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTTJYb2ZGMXV4Mmt2d1JQdWdjMGt2UWd4dndiMzhlZTlEZWUxRVljSERRWDZJak5USFJ3eTNDQnBwTGNoZV9GN1JBMkpQZUNCQTJmc2JvX19ENDcwSUVsandGWTFlcHpQcGY1Z0xrcFdINm9qSTRFTnM4WmNzTGNUYV9mcmZuaHpMd3dnOGd5S2NjYTRwcDYzLU5xWUJBV2REazJETWVnVzdqR2JjUTlBSGwyZldpcXdjQ2RoS2tiOVpmVG95YTVYeHQ3VHJCdFNTS0twZ3hn0gHbAUFVX3lxTE9nTUxUX0ZlazZFTGlURTZZd0s4UEtiRTJqdDBoY1dEVnU5UkJ0ZXFzeXowOXhWc0M1QnU1RUJfVmFsY3dmdFVZdjgxUFpQRktOR3FjSEdmWGw2YlhsOWRoTXI0SHQtaGlvd2MteVlMTmQyM3kwaUx2aTR4N3BmUWdSNkxaWjlORmxnU1F0RVFwcnNELUx4UlN5OElQaFBUQlBldHJvdjlKUXNTbXg5TUVKTUg0b3hjQzR2aFl6UXVMMkk2ankxaHh6Zno0NWNUWl9LWlJLMDFhc3QxSQ?oc=5",
+      "etiqueta": "Copas",
+      "alt": "San Martín remeció el mercado fichando a campeón de la Sudamericana con River Plate: \"Por un año\" (según Diario Libero)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\ndomingo 27 de diciembre de 2026\n\n1️⃣ Bolívar 2026: Las razones de una corona esquiva\n2️⃣ El fútbol boliviano apunta a castigar los atrasos salariales desde 2027\n3️⃣ División Profesional: ya se conoce la modalidad de los torneos de 2027\n4️⃣ Always Ready potencia su ofensiva con la llegada de Alex Cáceres\n5️⃣ Con Miguelito como figura, Cotoca vivió una fiesta solidaria\n6️⃣ San Martín remeció el mercado fichando a campeón de la Sudamericana con River Plate: \"Por un año\"\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaSudamericana #AlwaysReady #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-27.zip"
+}
