@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-28",
+  "fechaTexto": "lunes 28 de diciembre de 2026",
+  "generado": "2026-12-28T21:51:58Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, lunes 28 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026",
+      "resumen": "Un total de 520 futbolistas bolivianos nacidos en territorio nacional participaron en la temporada 2026 de la División Profesional. Santa Cruz lideró ampliamente el registro con 280.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/santa-cruz-vez-gran-semillero-futbol-boliviano-2026_1798469732",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026 (según El Deber)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Realidades opuestas en el mercado paceño rumbo a 2027",
+      "resumen": "Con la mirada puesta en la temporada 2027 y la Copa Libertadores, los equipos paceños atraviesan momentos muy distintos en el armado de sus plantillas. Mientras Bolívar y The Strongest.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/28/realidades-opuestas-en-el-mercado-paceno-rumbo-a-2027/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Realidades opuestas en el mercado paceño rumbo a 2027 (según El Diario)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "División Profesional: ya se conoce la modalidad de los torneos de 2027",
+      "resumen": "División Profesional: ya se conoce la modalidad de los torneos de 2027.",
+      "medio": "Los Tiempos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1J2VXRhUzJ4a0VBN2hjZ1JtRFJIczdlZ2p6aTNkR1BMV2RNVUZRRzJQUGFYM0VOVkd3VEZ5UDFpdVlvMDYycG5OUWk3TU1qM3Z0U1Q3Q2p2ZVRQbnYwQXF4NktHX0I2UXBEZlkzZ2ZqVjFmQkhMNlNLN1BQNXFtdnowYVdvZXY1TGV0cWlfSWVDS0s3Z3pFOXJmb3l5Q0MzaVNKY2VFclcxTW1j?oc=5",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "División Profesional: ya se conoce la modalidad de los torneos de 2027 (según Los Tiempos)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Jorge Lovera afrontará un nuevo desafío en Nacional Potosí",
+      "resumen": "Cuando todo apuntaba a su regreso a Guabirá, el mediocampista fue anunciado como nuevo refuerzo del conjunto potosino para la temporada 2027. El ex capitán de Oriente Petrolero afrontará.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/jorge-lovera-afrontara-nuevo-desafio-nacional-potosi_1798479594",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Jorge Lovera afrontará un nuevo desafío en Nacional Potosí (según El Deber)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "¿Cuándo debuta La Verde en las Eliminatorias rumbo al Mundial 2030?",
+      "resumen": "La Verde volverá a jugar por un cupo mundialista donde solo siete selecciones competirán y cinco pueden llegar al Mundial 2030.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/cuando-debuta-la-verde-en-las-eliminatorias-rumbo-al-mundial-2030-20261227201126",
+      "etiqueta": "La Verde",
+      "alt": "¿Cuándo debuta La Verde en las Eliminatorias rumbo al Mundial 2030? (según Red Uno)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Campeón de la Copa Sudamericana: El importante defensor argentino que empezó a sonar en la U",
+      "resumen": "Campeón de la Copa Sudamericana: El importante defensor argentino que empezó a sonar.",
+      "medio": "Chilevisión",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGd5b01qT3U2WTJiZlRyejVoa1RYRnJnem9kN1BZUURKSjVfaFIzaXc0SDJxVmZtdTNHdkJMVW5qYUlZNzRnSTZiMTZYQWd1TUV3Q00wbmN4Tl9xYloyVW9ZRjRWdlZ1VEFWWVZWZjNjYUFhanZpNEJkR1laWGQ2Y01NZWFHTV8tajFrY0ZYYnpSb0hNRnl2YS1kYVRsWDF0QXBNZ3ZJejJVWEp5U3NsSUg2M2VqOGpBaE1ncnlKa2hJN2lSU2c?oc=5",
+      "etiqueta": "Copas",
+      "alt": "Campeón de la Copa Sudamericana: El importante defensor argentino que empezó a sonar en la U (según Chilevisión)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nlunes 28 de diciembre de 2026\n\n1️⃣ Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026\n2️⃣ Realidades opuestas en el mercado paceño rumbo a 2027\n3️⃣ División Profesional: ya se conoce la modalidad de los torneos de 2027\n4️⃣ Jorge Lovera afrontará un nuevo desafío en Nacional Potosí\n5️⃣ ¿Cuándo debuta La Verde en las Eliminatorias rumbo al Mundial 2030?\n6️⃣ Campeón de la Copa Sudamericana: El importante defensor argentino que empezó a sonar en la U\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Bolívar",
+  "zip": "ghatu-deportes-carrusel-2026-12-28.zip"
+}
