@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-30",
+  "fechaTexto": "miércoles 30 de diciembre de 2026",
+  "generado": "2026-12-30T18:55:22Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, miércoles 30 de diciembre de 2026"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Always Ready mueve su equipo y se proyecta",
+      "resumen": "La dirigencia del bicampeón nacional, Always Ready, no hace pausa ni por las fiestas de fin de año y con tiempo mueve su plantel para llegar en buenas condiciones a la Copa Libertadores.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/30/always-ready-mueve-su-equipo-y-se-proyecta/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Always Ready mueve su equipo y se proyecta (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "The Strongest tiene definidos sus rivales para la Serie Río de la Plata en Uruguay",
+      "resumen": "El Tigre se medirá con dos equipos uruguayos: Colón FC el martes 19 de enero y Miramar Misiones el viernes 22, como parte de su preparación para la temporada 2027 y la Copa Libertadores.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/the-strongest-tiene-definidos-rivales-serie-rio-plata-uruguay_1798588905",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "The Strongest tiene definidos sus rivales para la Serie Río de la Plata en Uruguay (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "¿Qué departamento aporta más jugadores al fútbol boliviano?",
+      "resumen": "Un registro de la temporada 2026 de la División Profesional contabilizó 520 futbolistas bolivianos. Los nacidos en Santa Cruz representan casi la mitad del total, mientras que La Paz.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/atencion-este-es-el-departamento-que-aporta-mas-jugadores-al-futbol-boliviano-20261229150535",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "¿Qué departamento aporta más jugadores al fútbol boliviano? (según Red Uno)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Oriente se desmantela de a poco: Leo Vaca se marcha a Nacional Potosí",
+      "resumen": "El jugador, clave en la clasificación a la Copa Sudamericana, deja el equipo refinero en medio de la crisis económica del club.",
+      "medio": "Red Uno",
+      "url": "https://www.reduno.com.bo/deportes/oriente-se-desmantela-de-a-poco-leo-vaca-se-marcha-a-nacional-potosi-20261229140129",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Oriente se desmantela de a poco: Leo Vaca se marcha a Nacional Potosí (según Red Uno)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Fbf aún procura amistosos para la sub-20",
+      "resumen": "El entrenador de la selección boliviana de fútbol Sub-20, Gabriel Ramírez, informó que los amistosos anunciados frente a similares de Chile o Paraguay, aún no fueron.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2026/12/30/fbf-aun-procura-amistosos-para-la-sub-20/",
+      "etiqueta": "La Verde",
+      "alt": "Fbf aún procura amistosos para la sub-20 (según El Diario)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores",
+      "resumen": "Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores.",
+      "medio": "C5N",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUm1ZZFp3SUZrWnlVcTBTN2w5OURkMHRBZU1hME9IbjBscC1qbnQyZ2FQOHhWSWtyR2tSdUNGa0dFVTBFQWVzSzlMSm5BOWVNeUJDd1ZvQWNzajJKSGZWYzFTbG54VjVxYjJDSUlpN2NSd01HeU1PblhfaVVWSGFCY3FVTkpTd2hEbDZTb0NvUmlTTEFPc3pyekFSQWN1R3dmM0xSYnkyLWJEZjVVMFlKctIBtgFBVV95cUxNNnp0T2h1alRXZ2hvR2dDM2owT2dhazByLXRsdUZyZnp4cjNwc21FLWhfNldTY1FFbmJPX295YkdwUDhPRU81OTlMdmhqRVNBcWM3QWJPQ3F2T0p6dDhiVmsyWFFWVENqOFZkenpiQVlkT0RpRGJvMEY5LTEtVlY1cy1hWDVOZDJScTV0QlNoRzgtbl9LYjlvOF9Vb1pjekVnX29OMWc5MEZ2bVlteEEwYjlqMVk3UQ?oc=5",
+      "etiqueta": "Copas",
+      "alt": "Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores (según C5N)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nmiércoles 30 de diciembre de 2026\n\n1️⃣ Always Ready mueve su equipo y se proyecta\n2️⃣ The Strongest tiene definidos sus rivales para la Serie Río de la Plata en Uruguay\n3️⃣ ¿Qué departamento aporta más jugadores al fútbol boliviano?\n4️⃣ Oriente se desmantela de a poco: Leo Vaca se marcha a Nacional Potosí\n5️⃣ Fbf aún procura amistosos para la sub-20\n6️⃣ Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #AlwaysReady #TheStrongest",
+  "zip": "ghatu-deportes-carrusel-2026-12-30.zip"
+}
