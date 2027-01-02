@@ -1,80 +1,80 @@
 {
-  "fecha": "2026-12-31",
-  "fechaTexto": "jueves 31 de diciembre de 2026",
-  "generado": "2026-12-31T19:19:29Z",
+  "fecha": "2027-01-02",
+  "fechaTexto": "sábado 2 de enero de 2027",
+  "generado": "2027-01-02T17:45:08Z",
   "zona": "America/La_Paz",
   "slides": [
     {
       "n": 1,
       "archivo": "1.png",
       "tipo": "portada",
-      "alt": "Portada: lo más importante del fútbol hoy, jueves 31 de diciembre de 2026"
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 2 de enero de 2027"
     },
     {
       "n": 2,
       "archivo": "2.png",
       "tipo": "noticia",
-      "titular": "Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia",
-      "resumen": "La Federación Boliviana de Fútbol (FBF) comunicó oficialmente a los clubes de la División Profesional las fechas de los dos periodos de habilitación y transferencia de futbolistas para 2027.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/dos-ventanas-habilitacion-asi-movera-mercado-pases-bolivia_1798721864",
+      "titular": "Triverio y los cracks que brillaron el 2026",
+      "resumen": "La temporada 2026 de la División Profesional del fútbol boliviano llegó a su cierre dejando aspectos positivos y también negativos. Dejando de lado lo malo, habrá que reconocer que hubo.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/02/triverio-y-los-cracks-que-brillaron-el-2026/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia (según El Deber)"
+      "alt": "Triverio y los cracks que brillaron el 2026 (según El Diario)"
     },
     {
       "n": 3,
       "archivo": "3.png",
       "tipo": "noticia",
-      "titular": "The Strongest refuerza su ataque con la incorporación de César Menacho",
-      "resumen": "El atacante cruceño se suma al conjunto paceño, que continúa reforzando su plantel con la mira puesta en la Copa Libertadores 2027.",
+      "titular": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest",
+      "resumen": "Tras cerrar su segundo ciclo en Blooming, el volante nacional afrontará un nuevo desafío con el conjunto atigrado, que disputará la Copa Libertadores.",
       "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/the-strongest-refuerza-ataque-incorporacion-cesar-menacho_1798671388",
+      "url": "https://eldeber.com.bo/deportes/moises-villarroel-cambia-camiseta-refuerza-mediocampo-the-strongest_1798828216",
       "etiqueta": "Fútbol boliviano",
-      "alt": "The Strongest refuerza su ataque con la incorporación de César Menacho (según El Deber)"
+      "alt": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest (según El Deber)"
     },
     {
       "n": 4,
       "archivo": "4.png",
       "tipo": "noticia",
-      "titular": "Nacional Potosí se refuerza con Vaca, Lino y Yanarico para la Copa Sudamericana 2027",
-      "resumen": "Nacional Potosí se refuerza con Vaca, Lino y Yanarico para la Copa Sudamericana 2027.",
-      "medio": "El Potosí",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEZ2OVZ0TFVTT1Atc1lCMkIyeXBSQlVWTXVQLUQ0MENZa1BEcmRBN2kySmpJUlhyVWpEOUQwTjJmbWF4SnJ5VEJvdkRoVDEySmhUcC1KQkJTWmlvN19HdVhlRzRBdVFFcTlQRmlYLTBETllPaWkwQkxxdVVrNVp1N2NHN0FYeVdwMWlTaEh6SmxvZ2RsYzdXR0thNXdvcTFGeEx0SWs2UmpEZE9jVXM0ZEQtRmFDSHFrd2tndkJLQ0U5LTV3?oc=5",
+      "titular": "NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto",
+      "resumen": "El 2027 arrancó con todo. The King clavó un triple-doble inédito, Boston sigue de paseo por la Liga y San Antonio no afloja.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/basquet/nba-principales-resultados-1-enero-2027-lebron-james-sixers-boston-celtics-racha-victorias-san-antonio-spurs-lider_0_CszEG9cuJl.html",
       "etiqueta": "Fútbol boliviano",
-      "alt": "Nacional Potosí se refuerza con Vaca, Lino y Yanarico para la Copa Sudamericana 2027 (según El Potosí)"
+      "alt": "NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto (según Olé)"
     },
     {
       "n": 5,
       "archivo": "5.png",
       "tipo": "noticia",
-      "titular": "\"No afecta en nada\", Yuri Gil minimiza la quita del título y apunta al ascenso en 2027",
-      "resumen": "La dirigencia de Wilstermann decidió restarle trascendencia al reciente fallo del Tribunal Superior de Apelación (TSA) de la Federación Boliviana de Fútbol, resolución que revocó los puntos.",
-      "medio": "Opinión",
-      "url": "https://www.opinion.com.bo/deportes/afecta-nada-yuri-gil-minimiza-quita-titulo-apunta-ascenso-2027/202612301211371001241.html",
+      "titular": "Equipos cruceños siguen endeudados",
+      "resumen": "En el cierre de 2026, futbolistas de los cruceños Blooming y Oriente Petrolero viven en incertidumbre debido a que ambos clubes les adeudan salarios de varios meses y no hay.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/02/equipos-crucenos-siguen-endeudados/",
       "etiqueta": "Fútbol boliviano",
-      "alt": "\"No afecta en nada\", Yuri Gil minimiza la quita del título y apunta al ascenso en 2027 (según Opinión)"
+      "alt": "Equipos cruceños siguen endeudados (según El Diario)"
     },
     {
       "n": 6,
       "archivo": "6.png",
       "tipo": "noticia",
-      "titular": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming",
-      "resumen": "El volante de 24 años estampó su firma este jueves y dejó Oriente Petrolero para incorporarse a la academia celeste. Llega con experiencia internacional, recorrido en la selección boliviana.",
-      "medio": "El Deber",
-      "url": "https://eldeber.com.bo/deportes/jamir-berdecio-cruza-vereda-convierte-nuevo-jugador-blooming_1798738868",
+      "titular": "Mundialistas son la base de La Verde Sub-20",
+      "resumen": "El seleccionado boliviano, de la categoría Sub-20, cuenta con ocho jugadores del equipo Sub-17, que jugó la Copa Mundial Qatar 2025, y que serán el pilar para encarar el XXXII Campeonato.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/01/mundialistas-son-la-base-de-la-verde-sub-20/",
       "etiqueta": "La Verde",
-      "alt": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming (según El Deber)"
+      "alt": "Mundialistas son la base de La Verde Sub-20 (según El Diario)"
     },
     {
       "n": 7,
       "archivo": "7.png",
       "tipo": "noticia",
-      "titular": "Deportivo Madryn busca sumar a un mundialista y campeón de la Copa Libertadores para jugar en Primera",
-      "resumen": "Deportivo Madryn busca sumar a un mundialista y campeón de la Copa Libertadores para jugar.",
-      "medio": "Somos Jujuy",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSmlnM2l3M2I4TEI4MDJ0SXFiZTZ0QlczTGhOQ3dISHVzN2JjcEdhN3ZHU3YzYmR4REIycDUwMUQ1Nzh2dVdvNGpaYURKR1U5a2pjOEZldEJhQVJEbFpPS01jNFpqTDFKVXpWYjhMSXhnOVlNM2tIWWk3N2ZZN1pYN2pzMlAwRlZIdnIxZ3Q5Z1UzVjVVZHhtbGM3QmlmWUdmREpZOGNLQ1FLYWtDNkJSb3BfcVBiRDNNdDR4NHl3Y2swcDlZblHSAcsBQVVfeXFMTVMwRXpXQ0drT0hROEwxbU5BNXFTdGt3Q1NPSkREOG01WExnM0xuU3pxN1A3X1RacEowRktwVWRQWTVLZDFhcE95c0ZLV1FEeFNYN2V2ajJhblc1SjJpQkIzTjRnY2t6Y0ZHQUpwWi00WDNqcjB1cmxNMW8zSFdYMFZRQlFUelRZUHRLNnhYVERhZERHRGNyekJCbnJ4MC0wSG5WTVVrYmdQd184ckwzRW8tODZOMGphNjY1bE02eWJaWjZvbTlUYV9ENGc?oc=5",
+      "titular": "El primer refuerzo para Instituto en un 2027 histórico",
+      "resumen": "César Rigamonti, ex Belgrano, se convirtió en la primera cara nueva de la Gloria, que jugará la Copa Sudamericana.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/instituto/rigamonti-instituto-refuerzo_0_Te3QhhiqRX.html",
       "etiqueta": "Copas",
-      "alt": "Deportivo Madryn busca sumar a un mundialista y campeón de la Copa Libertadores para jugar en Primera (según Somos Jujuy)"
+      "alt": "El primer refuerzo para Instituto en un 2027 histórico (según Olé)"
     },
     {
       "n": 8,
@@ -83,6 +83,6 @@
       "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
     }
   ],
-  "epigrafe": "Lo más importante del fútbol hoy\njueves 31 de diciembre de 2026\n\n1️⃣ Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia\n2️⃣ The Strongest refuerza su ataque con la incorporación de César Menacho\n3️⃣ Nacional Potosí se refuerza con Vaca, Lino y Yanarico para la Copa Sudamericana 2027\n4️⃣ \"No afecta en nada\", Yuri Gil minimiza la quita del título y apunta al ascenso en 2027\n5️⃣ Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming\n6️⃣ Deportivo Madryn busca sumar a un mundialista y campeón de la Copa Libertadores para jugar en Primera\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Blooming",
-  "zip": "ghatu-deportes-carrusel-2026-12-31.zip"
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 2 de enero de 2027\n\n1️⃣ Triverio y los cracks que brillaron el 2026\n2️⃣ Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest\n3️⃣ NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto\n4️⃣ Equipos cruceños siguen endeudados\n5️⃣ Mundialistas son la base de La Verde Sub-20\n6️⃣ El primer refuerzo para Instituto en un 2027 histórico\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Blooming #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2027-01-02.zip"
 }

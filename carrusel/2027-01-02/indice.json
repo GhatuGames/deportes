@@ -1,0 +1,88 @@
+{
+  "fecha": "2027-01-02",
+  "fechaTexto": "sábado 2 de enero de 2027",
+  "generado": "2027-01-02T17:45:08Z",
+  "zona": "America/La_Paz",
+  "slides": [
+    {
+      "n": 1,
+      "archivo": "1.png",
+      "tipo": "portada",
+      "alt": "Portada: lo más importante del fútbol hoy, sábado 2 de enero de 2027"
+    },
+    {
+      "n": 2,
+      "archivo": "2.png",
+      "tipo": "noticia",
+      "titular": "Triverio y los cracks que brillaron el 2026",
+      "resumen": "La temporada 2026 de la División Profesional del fútbol boliviano llegó a su cierre dejando aspectos positivos y también negativos. Dejando de lado lo malo, habrá que reconocer que hubo.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/02/triverio-y-los-cracks-que-brillaron-el-2026/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Triverio y los cracks que brillaron el 2026 (según El Diario)"
+    },
+    {
+      "n": 3,
+      "archivo": "3.png",
+      "tipo": "noticia",
+      "titular": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest",
+      "resumen": "Tras cerrar su segundo ciclo en Blooming, el volante nacional afrontará un nuevo desafío con el conjunto atigrado, que disputará la Copa Libertadores.",
+      "medio": "El Deber",
+      "url": "https://eldeber.com.bo/deportes/moises-villarroel-cambia-camiseta-refuerza-mediocampo-the-strongest_1798828216",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest (según El Deber)"
+    },
+    {
+      "n": 4,
+      "archivo": "4.png",
+      "tipo": "noticia",
+      "titular": "NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto",
+      "resumen": "El 2027 arrancó con todo. The King clavó un triple-doble inédito, Boston sigue de paseo por la Liga y San Antonio no afloja.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/basquet/nba-principales-resultados-1-enero-2027-lebron-james-sixers-boston-celtics-racha-victorias-san-antonio-spurs-lider_0_CszEG9cuJl.html",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto (según Olé)"
+    },
+    {
+      "n": 5,
+      "archivo": "5.png",
+      "tipo": "noticia",
+      "titular": "Equipos cruceños siguen endeudados",
+      "resumen": "En el cierre de 2026, futbolistas de los cruceños Blooming y Oriente Petrolero viven en incertidumbre debido a que ambos clubes les adeudan salarios de varios meses y no hay.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/02/equipos-crucenos-siguen-endeudados/",
+      "etiqueta": "Fútbol boliviano",
+      "alt": "Equipos cruceños siguen endeudados (según El Diario)"
+    },
+    {
+      "n": 6,
+      "archivo": "6.png",
+      "tipo": "noticia",
+      "titular": "Mundialistas son la base de La Verde Sub-20",
+      "resumen": "El seleccionado boliviano, de la categoría Sub-20, cuenta con ocho jugadores del equipo Sub-17, que jugó la Copa Mundial Qatar 2025, y que serán el pilar para encarar el XXXII Campeonato.",
+      "medio": "El Diario",
+      "url": "https://www.eldiario.net/portal/2027/01/01/mundialistas-son-la-base-de-la-verde-sub-20/",
+      "etiqueta": "La Verde",
+      "alt": "Mundialistas son la base de La Verde Sub-20 (según El Diario)"
+    },
+    {
+      "n": 7,
+      "archivo": "7.png",
+      "tipo": "noticia",
+      "titular": "El primer refuerzo para Instituto en un 2027 histórico",
+      "resumen": "César Rigamonti, ex Belgrano, se convirtió en la primera cara nueva de la Gloria, que jugará la Copa Sudamericana.",
+      "medio": "Olé",
+      "url": "https://www.ole.com.ar/instituto/rigamonti-instituto-refuerzo_0_Te3QhhiqRX.html",
+      "etiqueta": "Copas",
+      "alt": "El primer refuerzo para Instituto en un 2027 histórico (según Olé)"
+    },
+    {
+      "n": 8,
+      "archivo": "8.png",
+      "tipo": "cierre",
+      "alt": "Cierre: sigue a Ghatu Deportes en Facebook y en la web. Hecho por Ghatu Games."
+    }
+  ],
+  "epigrafe": "Lo más importante del fútbol hoy\nsábado 2 de enero de 2027\n\n1️⃣ Triverio y los cracks que brillaron el 2026\n2️⃣ Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest\n3️⃣ NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto\n4️⃣ Equipos cruceños siguen endeudados\n5️⃣ Mundialistas son la base de La Verde Sub-20\n6️⃣ El primer refuerzo para Instituto en un 2027 histórico\n\nLee las notas y descarga el carrusel en:\nhttps://ghatugames.github.io/deportes/carrusel/\n\nSíguenos en Facebook: Ghatu Deportes\nHecho por Ghatu Games\n\n#GhatuDeportes #Fútbol #FútbolBoliviano #LaVerde #DivisiónProfesional #CopaLibertadores #CopaSudamericana #TheStrongest #Blooming #SanAntonio",
+  "zip": "ghatu-deportes-carrusel-2027-01-02.zip"
+}
